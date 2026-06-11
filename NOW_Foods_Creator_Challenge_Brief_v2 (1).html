@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>NOW Foods × TikTok Shop · Creator Challenge</title>
+<meta name="description" content="NOW Foods Creator Challenge — $25,000 prize pool across two pathways. Interactive brief for TikTok Shop creators."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --now-red:#C8202F;--now-red-deep:#A11D26;--now-red-soft:#E13E4D;--now-red-bright:#ED4C5C;--now-red-pale:#FCE5E7;
+  --leaf-green:#2D5F3F;--leaf-green-deep:#1F4A2C;--leaf-green-soft:#6FA572;--leaf-green-pale:#DCEBE0;
+  --cream:#FDF9F0;--cream-deep:#F5EFE0;--cream-pale:#FFFCF5;--paper:#FFFFFF;
+  --charcoal:#1C2A1F;--charcoal-soft:#2D3D31;--pencil:#6B7268;--pencil-light:#B8BFB5;
+  --paper-line:#E6E1D2;--gold:#C7A961;--silver:#B8B8B8;--bronze:#CD7F32;
+  --display:'Outfit',-apple-system,sans-serif;--body:'Inter',-apple-system,sans-serif;
+  --mono:'JetBrains Mono',monospace;--script:'Caveat',cursive;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:15px;line-height:1.6;color:var(--charcoal);background:var(--cream);-webkit-font-smoothing:antialiased;overflow-x:hidden;animation:fadeIn .5s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:1;background-image:radial-gradient(rgba(45,95,63,0.025) 1px,transparent 1px);background-size:28px 28px}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--now-red),var(--leaf-green));z-index:1000;transition:width .1s ease;box-shadow:0 0 8px rgba(200,32,47,0.4)}
+
+/* LEAF DECORATIONS */
+.leaf-deco{position:absolute;pointer-events:none;opacity:0.5;z-index:1;animation:leafDrift 14s ease-in-out infinite;color:var(--leaf-green-soft)}
+.leaf-deco.l1{top:60px;right:6%;width:42px;height:42px;animation-delay:0s}
+.leaf-deco.l2{top:200px;right:14%;width:28px;height:28px;animation-delay:-4s;opacity:0.35}
+.leaf-deco.l3{top:80px;right:22%;width:20px;height:20px;animation-delay:-9s;opacity:0.4}
+.leaf-deco.l4{top:260px;right:3%;width:34px;height:34px;animation-delay:-13s;opacity:0.3}
+@keyframes leafDrift{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-6px,10px) rotate(12deg)}50%{transform:translate(5px,-6px) rotate(-8deg)}75%{transform:translate(-3px,5px) rotate(6deg)}}
+
+/* TOP BAR */
+.top-bar{position:sticky;top:0;z-index:100;background:var(--cream-pale);border-bottom:1px solid var(--paper-line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.top-bar-inner{max-width:1280px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand-mark{display:flex;align-items:center;gap:12px}
+.brand-logo{width:52px;height:52px;border-radius:8px;background:linear-gradient(135deg,var(--now-red),var(--now-red-deep));color:#FFF;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:900;font-size:18px;letter-spacing:-0.02em;position:relative;box-shadow:0 4px 14px rgba(200,32,47,0.25)}
+.brand-logo::after{content:'';position:absolute;width:14px;height:14px;background:var(--leaf-green-soft);border-radius:50% 0 50% 50%;top:-3px;right:-3px;transform:rotate(-30deg);box-shadow:0 2px 4px rgba(0,0,0,0.1)}
+.brand-mark-text{display:flex;flex-direction:column;line-height:1.1}
+.bm-top{font-family:var(--display);font-size:18px;font-weight:800;color:var(--charcoal);letter-spacing:-0.01em}
+.bm-sub{font-family:var(--body);font-size:10px;font-weight:500;color:var(--pencil);text-transform:uppercase;letter-spacing:0.12em;margin-top:2px}
+.bm-sub b{color:var(--now-red);font-weight:700}
+.top-meta{display:flex;align-items:center;gap:16px;font-family:var(--mono);font-size:10px;color:var(--pencil);text-transform:uppercase;letter-spacing:0.1em}
+.tm-status{display:inline-flex;align-items:center;gap:6px}
+.tm-dot{width:6px;height:6px;border-radius:50%;background:var(--leaf-green-soft);animation:pulseDot 2s ease-in-out infinite}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:0.6}}
+.tour-trigger{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;background:linear-gradient(135deg,var(--now-red),var(--now-red-deep));color:#FFF;border:none;border-radius:20px;font-family:var(--body);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;cursor:pointer;transition:all .2s ease;white-space:nowrap;box-shadow:0 2px 8px rgba(200,32,47,0.25)}
+.tour-trigger:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(200,32,47,0.35)}
+.tour-trigger.first-time{animation:tourPulse 2.2s ease-in-out 3}
+@keyframes tourPulse{0%,100%{box-shadow:0 2px 8px rgba(200,32,47,0.25)}50%{box-shadow:0 2px 8px rgba(200,32,47,0.25),0 0 0 8px rgba(200,32,47,0.15)}}
+
+/* NAV */
+.nav-wrap{position:sticky;top:80px;z-index:99;background:var(--cream);border-bottom:1px solid var(--paper-line)}
+.nav-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:flex;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-tab{position:relative;padding:18px 22px;font-family:var(--body);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--pencil);background:transparent;border:none;cursor:pointer;white-space:nowrap;transition:color .2s ease;display:flex;align-items:center;gap:8px}
+.nav-tab:hover{color:var(--charcoal)}
+.nav-tab.active{color:var(--now-red)}
+.nav-tab.active::after{content:'';position:absolute;bottom:-1px;left:22px;right:22px;height:2px;background:var(--now-red)}
+.nav-dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:0.3}
+.nav-tab.active .nav-dot{opacity:1;background:var(--now-red)}
+
+/* SECTIONS */
+.section{display:none;opacity:0;transform:translate3d(0,12px,0);transition:opacity .38s ease,transform .38s ease;position:relative;z-index:2}
+.section.active{display:block;opacity:1;transform:translate3d(0,0,0)}
+.content{max-width:1280px;margin:0 auto;padding:0 32px 80px}
+
+/* OVERVIEW HERO */
+.hero{max-width:1280px;margin:0 auto;padding:70px 32px 40px;position:relative;z-index:2}
+.hero-eyebrow{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--now-red);text-transform:uppercase;letter-spacing:0.18em;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--now-red)}
+.hero-title{font-family:var(--display);font-size:64px;font-weight:800;line-height:1.05;color:var(--charcoal);letter-spacing:-0.02em;max-width:900px;margin-bottom:20px}
+.hero-title em{font-style:normal;color:var(--now-red);font-weight:900}
+.hero-title .accent{font-family:var(--script);font-style:normal;font-size:1em;color:var(--leaf-green);font-weight:600}
+.hero-sub{font-size:17px;color:var(--pencil);max-width:780px;line-height:1.7;margin-bottom:32px}
+.hero-sub b{color:var(--charcoal);font-weight:600}
+
+/* MEGA PRIZE CARD WITH DONUT */
+.mega-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;margin-bottom:48px}
+.prize-mega{background:linear-gradient(135deg,var(--now-red) 0%,var(--now-red-deep) 100%);color:#FFF;border-radius:14px;padding:50px 52px;position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(200,32,47,0.25)}
+.prize-mega::before{content:'';position:absolute;top:-30%;right:-10%;width:60%;height:160%;background:radial-gradient(ellipse,rgba(255,255,255,0.10) 0%,transparent 60%);pointer-events:none}
+.prize-mega::after{content:'';position:absolute;width:160px;height:160px;background:var(--leaf-green-soft);opacity:0.18;border-radius:50% 0 50% 50%;top:-40px;right:-40px;transform:rotate(-15deg)}
+.prize-eye{font-family:var(--mono);font-size:11px;color:rgba(255,255,255,0.75);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:14px;position:relative}
+.prize-num{font-family:var(--display);font-size:124px;font-weight:900;line-height:0.95;letter-spacing:-0.04em;margin-bottom:14px;position:relative}
+.prize-num .dollar{font-size:0.55em;vertical-align:top;line-height:1;display:inline-block;margin-right:6px;font-weight:700}
+.prize-cap{font-family:var(--display);font-size:22px;font-weight:600;font-style:italic;color:rgba(255,255,255,0.95);max-width:560px;line-height:1.35;position:relative}
+.prize-cap em{font-style:normal;color:#FFF;font-weight:700;background:rgba(255,255,255,0.18);padding:2px 8px;border-radius:4px}
+
+/* DONUT CHART */
+.donut-card{background:var(--paper);border:1px solid var(--paper-line);border-radius:14px;padding:32px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.donut-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--now-red) 36%,var(--leaf-green) 36%,var(--leaf-green) 72%,var(--gold) 72%)}
+.donut-eye{font-family:var(--mono);font-size:10px;color:var(--pencil);text-transform:uppercase;letter-spacing:0.14em;margin-bottom:8px;font-weight:600}
+.donut-title{font-family:var(--display);font-size:18px;font-weight:700;color:var(--charcoal);margin-bottom:16px;text-align:center}
+.donut-wrap{width:200px;height:200px;position:relative;margin-bottom:18px}
+.donut-wrap svg{width:100%;height:100%;transform:rotate(-90deg)}
+.donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.donut-total{font-family:var(--display);font-size:30px;font-weight:900;color:var(--charcoal);letter-spacing:-0.02em;line-height:1}
+.donut-cap{font-family:var(--mono);font-size:9px;color:var(--pencil);text-transform:uppercase;letter-spacing:0.14em;margin-top:4px}
+.donut-legend{display:flex;flex-direction:column;gap:8px;width:100%;font-size:12px}
+.donut-leg{display:flex;align-items:center;gap:8px;color:var(--charcoal-soft)}
+.donut-leg-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.donut-leg-dot.red{background:var(--now-red)}
+.donut-leg-dot.green{background:var(--leaf-green)}
+.donut-leg-dot.gold{background:var(--gold)}
+.donut-leg-name{flex:1;font-weight:500}
+.donut-leg-val{font-family:var(--display);font-weight:700;color:var(--charcoal)}
+
+/* META STRIP */
+.meta-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--cream-pale);border:1px solid var(--paper-line);border-radius:8px;overflow:hidden;margin-bottom:60px}
+.meta-cell{padding:22px 24px;border-right:1px solid var(--paper-line)}
+.meta-cell:last-child{border-right:none}
+.meta-lbl{font-family:var(--mono);font-size:9px;color:var(--pencil);text-transform:uppercase;letter-spacing:0.14em;margin-bottom:6px}
+.meta-val{font-family:var(--display);font-size:30px;font-weight:800;color:var(--charcoal);letter-spacing:-0.015em;line-height:1.1}
+.meta-val em{font-style:normal;color:var(--now-red)}
+.meta-cap{font-size:12px;color:var(--pencil);margin-top:4px;line-height:1.4}
+
+/* PATHWAYS PREVIEW */
+.section-eyebrow{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--now-red);text-transform:uppercase;letter-spacing:0.14em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.section-eyebrow::before{content:'';width:20px;height:1px;background:var(--now-red)}
+.section-title{font-family:var(--display);font-size:36px;font-weight:800;color:var(--charcoal);letter-spacing:-0.015em;line-height:1.1;margin-bottom:32px}
+.section-title em{font-style:italic;color:var(--now-red)}
+.pathways-preview{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:60px}
+.ppath{background:var(--paper);border:1px solid var(--paper-line);border-radius:10px;padding:34px 32px;cursor:pointer;transition:all .25s ease;position:relative;overflow:hidden}
+.ppath::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--now-red)}
+.ppath.green::before{background:var(--leaf-green)}
+.ppath:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(200,32,47,0.10);border-color:var(--now-red)}
+.ppath.green:hover{box-shadow:0 14px 36px rgba(45,95,63,0.10);border-color:var(--leaf-green)}
+.ppath-num{font-family:var(--mono);font-size:10px;color:var(--now-red);font-weight:700;text-transform:uppercase;letter-spacing:0.14em;margin-bottom:12px}
+.ppath.green .ppath-num{color:var(--leaf-green)}
+.ppath-name{font-family:var(--display);font-size:30px;font-weight:800;color:var(--charcoal);line-height:1.15;margin-bottom:8px;letter-spacing:-0.01em}
+.ppath-desc{font-size:13.5px;color:var(--pencil);line-height:1.6;margin-bottom:20px}
+.ppath-pool{display:flex;align-items:baseline;gap:8px;padding-bottom:18px;border-bottom:1px dashed var(--paper-line);margin-bottom:18px}
+.ppath-pool-lbl{font-family:var(--mono);font-size:10px;color:var(--pencil);text-transform:uppercase;letter-spacing:0.12em}
+.ppath-pool-val{font-family:var(--display);font-size:32px;font-weight:900;color:var(--now-red);letter-spacing:-0.02em}
+.ppath.green .ppath-pool-val{color:var(--leaf-green)}
+.ppath-prizes{display:flex;flex-direction:column;gap:6px}
+.ppath-prize{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--charcoal-soft);padding:7px 0}
+.ppath-prize-rank{font-family:var(--mono);font-weight:600;color:var(--pencil);font-size:11px;letter-spacing:0.08em;text-transform:uppercase}
+.ppath-prize-amt{font-family:var(--display);font-weight:700;color:var(--charcoal);font-size:17px}
+.ppath-cta{margin-top:20px;padding-top:18px;border-top:1px dashed var(--paper-line);font-family:var(--body);font-size:11px;font-weight:600;color:var(--now-red);text-transform:uppercase;letter-spacing:0.1em;display:flex;align-items:center;justify-content:space-between}
+.ppath.green .ppath-cta{color:var(--leaf-green)}
+
+/* DUAL CALLOUT */
+.dual-strip{margin-bottom:0;background:linear-gradient(135deg,var(--leaf-green) 0%,var(--leaf-green-deep) 100%);color:#FFF;padding:46px 50px;border-radius:14px;position:relative;overflow:hidden;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease;display:grid;grid-template-columns:2fr 1fr;gap:36px;align-items:center}
+.dual-strip:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(45,95,63,0.25)}
+.dual-strip::before{content:'';position:absolute;top:-20%;right:-10%;width:340px;height:340px;background:radial-gradient(circle,rgba(255,255,255,0.08) 0%,transparent 60%);pointer-events:none}
+.dual-strip-text{position:relative}
+.dual-eye{font-family:var(--script);font-size:22px;color:rgba(255,255,255,0.85);margin-bottom:6px}
+.dual-title{font-family:var(--display);font-size:36px;font-weight:800;line-height:1.1;margin-bottom:12px;position:relative;letter-spacing:-0.015em}
+.dual-title em{font-style:italic;color:var(--leaf-green-pale)}
+.dual-body{font-size:15px;line-height:1.7;max-width:520px;color:rgba(255,255,255,0.92);position:relative}
+.dual-body b{color:#FFF;font-weight:700}
+.dual-stack{position:relative;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.dual-stack-num{font-family:var(--display);font-size:60px;font-weight:900;color:#FFF;letter-spacing:-0.03em;line-height:1}
+.dual-stack-cap{font-family:var(--mono);font-size:10px;color:rgba(255,255,255,0.7);text-transform:uppercase;letter-spacing:0.14em}
+
+/* SECTION HEROES */
+.sec-hero{padding:60px 32px;border-bottom:1px solid var(--paper-line);position:relative;overflow:hidden}
+.sec-hero.red-bg{background:linear-gradient(135deg,var(--charcoal) 0%,var(--charcoal-soft) 100%);color:#FFF}
+.sec-hero.green-bg{background:linear-gradient(135deg,var(--leaf-green) 0%,var(--leaf-green-deep) 100%);color:#FFF}
+.sec-hero.red-bg::before,.sec-hero.green-bg::before{content:'';position:absolute;top:-40%;right:-5%;width:50%;height:200%;background:radial-gradient(ellipse,rgba(255,255,255,0.05) 0%,transparent 60%);pointer-events:none}
+.sec-hero-inner{max-width:1280px;margin:0 auto;position:relative}
+.sec-hero h1{font-family:var(--display);font-size:50px;font-weight:800;letter-spacing:-0.02em;line-height:1.05;margin-bottom:14px;color:#FFF}
+.sec-hero h1 em{font-style:italic;color:var(--now-red-bright)}
+.sec-hero.green-bg h1 em{color:var(--leaf-green-pale)}
+.sec-hero p{font-size:16px;line-height:1.7;max-width:780px;color:rgba(255,255,255,0.85)}
+.sec-hero-eye{font-family:var(--mono);font-size:11px;color:var(--now-red-bright);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:14px;font-weight:600}
+.sec-hero.green-bg .sec-hero-eye{color:var(--leaf-green-pale)}
+
+/* CONTENT BLOCKS */
+.content-block{padding:60px 0;border-bottom:1px dashed var(--paper-line)}
+.content-block:last-child{border-bottom:none}
+.block-header{display:flex;align-items:baseline;gap:18px;margin-bottom:32px;flex-wrap:wrap}
+.block-num{font-family:var(--mono);font-size:11px;color:var(--now-red);font-weight:700;letter-spacing:0.1em}
+.block-title{font-family:var(--display);font-size:34px;font-weight:800;color:var(--charcoal);letter-spacing:-0.015em;line-height:1.15}
+.block-title em{font-style:italic;color:var(--now-red)}
+.block-kicker{font-family:var(--script);font-size:22px;color:var(--pencil);margin-left:auto}
+
+/* PATHWAY DEEP DIVE */
+.path-detail{background:var(--paper);border:1px solid var(--paper-line);border-radius:12px;padding:0;margin-bottom:30px;position:relative;overflow:hidden}
+.path-detail-band{padding:36px 44px;background:linear-gradient(135deg,var(--now-red) 0%,var(--now-red-deep) 100%);color:#FFF;position:relative;overflow:hidden}
+.path-detail.green .path-detail-band{background:linear-gradient(135deg,var(--leaf-green) 0%,var(--leaf-green-deep) 100%)}
+.path-detail-band::before{content:'';position:absolute;top:-50%;right:-10%;width:50%;height:200%;background:radial-gradient(ellipse,rgba(255,255,255,0.10) 0%,transparent 60%);pointer-events:none}
+.path-detail-head{display:flex;align-items:center;gap:16px;margin-bottom:14px;flex-wrap:wrap;position:relative}
+.path-detail-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.3);color:#FFF;border-radius:20px;font-family:var(--mono);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em}
+.path-detail-title{font-family:var(--display);font-size:38px;font-weight:800;color:#FFF;letter-spacing:-0.015em;line-height:1}
+.path-detail-pool{display:flex;align-items:baseline;gap:10px;font-family:var(--display);font-size:18px;color:rgba(255,255,255,0.85);position:relative}
+.path-detail-pool b{font-size:30px;font-weight:900;color:#FFF;letter-spacing:-0.02em}
+.path-detail-body{padding:36px 44px;font-size:15px;line-height:1.7;color:var(--pencil)}
+.path-detail-body b{color:var(--charcoal);font-weight:600}
+
+/* PODIUM */
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:14px;padding:0 44px 36px;align-items:end}
+.podium-step{padding:24px 22px;background:var(--cream-pale);border-radius:8px;text-align:center;position:relative;border:1px solid var(--paper-line);transition:all .2s ease}
+.podium-step:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(200,32,47,0.08)}
+.podium-step.gold{background:linear-gradient(180deg,var(--now-red) 0%,var(--now-red-deep) 100%);color:#FFF;border-color:var(--now-red-deep);padding:36px 22px;box-shadow:0 12px 30px rgba(200,32,47,0.25)}
+.path-detail.green .podium-step.gold{background:linear-gradient(180deg,var(--leaf-green) 0%,var(--leaf-green-deep) 100%);border-color:var(--leaf-green-deep);box-shadow:0 12px 30px rgba(45,95,63,0.25)}
+.podium-step.gold .podium-rank,.podium-step.gold .podium-prize,.podium-step.gold .podium-desc{color:#FFF}
+.podium-step.gold .podium-prize{color:#FFF}
+.podium-step.silver{background:linear-gradient(180deg,#F2F2F2 0%,#E8E8E8 100%);border-color:#D0D0D0}
+.podium-step.bronze{background:linear-gradient(180deg,#F5E6D3 0%,#EDD9C0 100%);border-color:#D4B896}
+.podium-rank{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--charcoal-soft);text-transform:uppercase;letter-spacing:0.14em;margin-bottom:10px}
+.podium-trophy{font-size:36px;margin-bottom:8px;display:block}
+.podium-step.gold .podium-trophy{font-size:42px}
+.podium-prize{font-family:var(--display);font-size:36px;font-weight:900;color:var(--charcoal);letter-spacing:-0.02em;line-height:1;margin-bottom:6px}
+.podium-step.gold .podium-prize{font-size:44px}
+.podium-desc{font-size:12px;color:var(--charcoal-soft);line-height:1.4}
+
+/* TIEBREAKER + METRICS */
+.path-extras{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 44px 36px}
+.path-extra{padding:22px 24px;background:var(--cream-pale);border:1px solid var(--paper-line);border-radius:8px;display:flex;gap:14px;align-items:flex-start}
+.path-extra.tie{border-left:4px solid var(--gold);background:linear-gradient(135deg,rgba(199,169,97,0.06) 0%,var(--cream-pale) 100%)}
+.path-extra.metric{border-left:4px solid var(--now-red)}
+.path-detail.green .path-extra.metric{border-left-color:var(--leaf-green)}
+.path-extra-icon{font-size:24px;flex-shrink:0;line-height:1}
+.path-extra-content h4{font-family:var(--display);font-size:14px;font-weight:700;color:var(--charcoal);margin-bottom:4px;letter-spacing:0.02em;text-transform:uppercase}
+.path-extra-content p{font-size:13px;color:var(--charcoal-soft);line-height:1.55}
+.path-extra-content b{color:var(--charcoal);font-weight:600}
+
+/* BUDGET TABLE */
+.budget-table{background:var(--paper);border:1px solid var(--paper-line);border-radius:10px;overflow:hidden}
+.budget-row{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:18px 28px;border-bottom:1px solid var(--paper-line);transition:background .2s ease}
+.budget-row:hover:not(.total){background:var(--cream-pale)}
+.budget-row:last-child{border-bottom:none}
+.budget-row.total{background:var(--now-red);color:#FFF}
+.budget-row.total .budget-label{color:#FFF}
+.budget-row.total .budget-amt{color:#FFF;font-size:24px}
+.budget-label{font-family:var(--body);font-size:14px;color:var(--charcoal);font-weight:500;display:flex;align-items:center;gap:12px}
+.budget-label .budget-tag{display:inline-block;width:10px;height:10px;border-radius:50%}
+.budget-label .budget-tag.red{background:var(--now-red)}
+.budget-label .budget-tag.green{background:var(--leaf-green)}
+.budget-label .budget-tag.gold{background:var(--gold)}
+.budget-label b{font-weight:700}
+.budget-amt{font-family:var(--display);font-size:20px;font-weight:800;color:var(--charcoal);letter-spacing:-0.01em}
+
+/* DUAL — bonus cards */
+.dual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px}
+.dual-card{background:var(--paper);border:1px solid var(--paper-line);border-radius:12px;padding:36px 30px;position:relative;text-align:center;transition:all .25s ease}
+.dual-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(45,95,63,0.10);border-color:var(--leaf-green)}
+.dual-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--leaf-green-soft),var(--leaf-green));border-radius:12px 12px 0 0}
+.dual-card.top::before{background:linear-gradient(90deg,#F5D547,var(--gold))}
+.dual-card.top{border-color:rgba(199,169,97,0.4)}
+.dual-card.top:hover{box-shadow:0 16px 36px rgba(199,169,97,0.18);border-color:var(--gold)}
+.dual-rank{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--leaf-green);text-transform:uppercase;letter-spacing:0.14em;margin-bottom:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.dual-card.top .dual-rank{color:var(--gold)}
+.dual-icon{font-size:38px;margin-bottom:8px;display:block}
+.dual-amt{font-family:var(--display);font-size:54px;font-weight:900;color:var(--leaf-green);letter-spacing:-0.02em;line-height:1;margin-bottom:12px}
+.dual-card.top .dual-amt{color:var(--gold)}
+.dual-amt .plus{font-size:0.5em;vertical-align:top;color:var(--leaf-green-soft);font-weight:700}
+.dual-card.top .dual-amt .plus{color:#D4B650}
+.dual-cap{font-size:13px;color:var(--pencil);line-height:1.5}
+
+/* HOW IT QUALIFIES — flow */
+.qual-flow{display:grid;grid-template-columns:repeat(3,1fr) auto 1fr;gap:14px;align-items:stretch;margin-bottom:36px}
+.qual-step{background:var(--cream-pale);border:1px solid var(--paper-line);border-radius:10px;padding:24px;position:relative;text-align:center}
+.qual-step.pri{border-color:var(--now-red);background:linear-gradient(180deg,var(--now-red-pale) 0%,var(--cream-pale) 100%)}
+.qual-step.sec{border-color:var(--leaf-green);background:linear-gradient(180deg,var(--leaf-green-pale) 0%,var(--cream-pale) 100%)}
+.qual-step.result{background:linear-gradient(135deg,var(--gold) 0%,#a08545 100%);border:none;color:#FFF}
+.qual-arrow{display:flex;align-items:center;justify-content:center;font-size:24px;color:var(--pencil-light);font-weight:300}
+.qual-num{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--pencil);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:8px}
+.qual-step.pri .qual-num{color:var(--now-red)}
+.qual-step.sec .qual-num{color:var(--leaf-green)}
+.qual-step.result .qual-num{color:rgba(255,255,255,0.85)}
+.qual-icon{font-size:30px;margin-bottom:8px;display:block}
+.qual-text{font-family:var(--display);font-size:14px;font-weight:700;color:var(--charcoal);line-height:1.3}
+.qual-step.result .qual-text{color:#FFF;font-size:15px}
+.qual-sub{font-size:11px;color:var(--pencil);margin-top:6px;line-height:1.4}
+.qual-step.result .qual-sub{color:rgba(255,255,255,0.85)}
+
+/* SCENARIOS */
+.scenarios{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px}
+.scen{background:var(--paper);border:1px solid var(--paper-line);border-radius:10px;padding:28px 26px;position:relative;transition:all .25s ease;cursor:pointer}
+.scen:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(0,0,0,0.06);border-color:var(--now-red)}
+.scen.featured{border:2px solid var(--gold);background:linear-gradient(180deg,rgba(199,169,97,0.05) 0%,var(--paper) 50%)}
+.scen.featured::before{content:'BEST CASE';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold),#a08545);color:#FFF;font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:0.14em;padding:5px 12px;border-radius:12px;box-shadow:0 4px 10px rgba(199,169,97,0.3)}
+.scen-num{font-family:var(--mono);font-size:10px;color:var(--now-red);font-weight:700;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:10px}
+.scen-title{font-family:var(--display);font-size:22px;font-weight:800;color:var(--charcoal);margin-bottom:8px;letter-spacing:-0.01em;line-height:1.2}
+.scen-desc{font-size:13px;color:var(--pencil);line-height:1.55;margin-bottom:18px;min-height:54px}
+.scen-math{font-family:var(--mono);font-size:12px;color:var(--charcoal-soft);background:var(--cream-pale);border-radius:6px;padding:14px 16px;line-height:1.7;margin-bottom:14px}
+.scen-math .num{font-family:var(--display);font-weight:700;color:var(--charcoal)}
+.scen-total{display:flex;align-items:baseline;justify-content:space-between;padding-top:12px;border-top:1px dashed var(--paper-line)}
+.scen-total-lbl{font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:var(--pencil);font-weight:600}
+.scen-total-val{font-family:var(--display);font-size:32px;font-weight:900;color:var(--now-red);letter-spacing:-0.02em;line-height:1}
+.scen.featured .scen-total-val{color:var(--gold)}
+
+/* MAX EARN */
+.max-earn{background:linear-gradient(135deg,var(--gold) 0%,#a08545 100%);color:#FFF;border-radius:12px;padding:38px 42px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+.max-earn::before{content:'';position:absolute;top:-30%;right:-5%;width:40%;height:160%;background:radial-gradient(ellipse,rgba(255,255,255,0.12) 0%,transparent 60%);pointer-events:none}
+.max-earn-left{position:relative}
+.max-earn-eye{font-family:var(--mono);font-size:10px;font-weight:700;color:rgba(255,255,255,0.85);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:8px}
+.max-earn-title{font-family:var(--display);font-size:28px;font-weight:800;color:#FFF;margin-bottom:8px;letter-spacing:-0.01em;line-height:1.15}
+.max-earn-note{font-size:13.5px;color:rgba(255,255,255,0.85);line-height:1.6}
+.max-earn-num{position:relative;font-family:var(--display);font-size:84px;font-weight:900;color:#FFF;letter-spacing:-0.03em;line-height:1}
+.max-earn-num .ds{font-size:0.55em;vertical-align:top;font-weight:700;color:rgba(255,255,255,0.85);margin-right:4px}
+
+/* RULES */
+.rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:36px}
+.rule-card{background:var(--paper);border:1px solid var(--paper-line);border-radius:12px;padding:34px 32px;transition:all .25s ease;position:relative;overflow:hidden}
+.rule-card:hover{border-color:var(--now-red);transform:translateY(-3px);box-shadow:0 12px 30px rgba(200,32,47,0.08)}
+.rule-card-icon{width:60px;height:60px;border-radius:14px;background:linear-gradient(135deg,var(--now-red),var(--now-red-deep));color:#FFF;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;box-shadow:0 6px 14px rgba(200,32,47,0.2)}
+.rule-card-icon.green{background:linear-gradient(135deg,var(--leaf-green),var(--leaf-green-deep));box-shadow:0 6px 14px rgba(45,95,63,0.2)}
+.rule-card-icon.gold{background:linear-gradient(135deg,var(--gold),#a08545);box-shadow:0 6px 14px rgba(199,169,97,0.25)}
+.rule-card-eye{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--pencil);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:6px}
+.rule-card-title{font-family:var(--display);font-size:22px;font-weight:800;color:var(--charcoal);margin-bottom:10px;letter-spacing:-0.01em}
+.rule-card-body{font-size:14px;color:var(--pencil);line-height:1.65}
+.rule-card-body b{color:var(--charcoal);font-weight:600}
+
+/* ELIGIBILITY */
+.eligibility{background:linear-gradient(135deg,var(--paper) 0%,var(--cream-pale) 100%);border:1px solid var(--paper-line);border-radius:12px;padding:36px 38px}
+.elig-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:24px;flex-wrap:wrap}
+.elig-head-left h3{font-family:var(--display);font-size:26px;font-weight:800;color:var(--charcoal);margin-bottom:6px;letter-spacing:-0.015em}
+.elig-head-left p{font-size:13px;color:var(--pencil)}
+.elig-status{display:flex;align-items:center;gap:14px}
+.elig-ring{width:64px;height:64px;border-radius:50%;background:conic-gradient(var(--now-red) 0%,var(--paper-line) 0);display:flex;align-items:center;justify-content:center;transition:background .4s ease}
+.elig-ring.complete{background:conic-gradient(var(--leaf-green) 100%,var(--paper-line) 0)}
+.elig-ring-inner{width:52px;height:52px;border-radius:50%;background:var(--cream-pale);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:14px;font-weight:800;color:var(--charcoal)}
+.elig-ring.complete .elig-ring-inner{color:var(--leaf-green)}
+.elig-msg{font-family:var(--display);font-size:14px;font-weight:700;color:var(--charcoal)}
+.elig-msg.ready{color:var(--leaf-green)}
+.elig-check{display:flex;align-items:flex-start;gap:14px;padding:16px 0;cursor:pointer;font-size:14.5px;color:var(--charcoal-soft);line-height:1.5;transition:color .2s ease;border-bottom:1px dashed var(--paper-line)}
+.elig-check:last-child{border-bottom:none}
+.elig-check:hover{color:var(--charcoal)}
+.elig-checkbox{width:22px;height:22px;border:2px solid var(--pencil-light);border-radius:5px;flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;transition:all .2s ease}
+.elig-check.checked .elig-checkbox{background:var(--leaf-green);border-color:var(--leaf-green)}
+.elig-check.checked .elig-checkbox::after{content:'✓';color:#FFF;font-size:14px;font-weight:700}
+.elig-check.checked{color:var(--pencil)}
+.elig-check.checked .elig-text{text-decoration:line-through;text-decoration-color:var(--pencil-light)}
+.elig-text b{color:var(--charcoal);font-weight:600}
+.elig-check.checked .elig-text b{color:var(--pencil)}
+
+/* CALCULATOR */
+.calc-block{background:var(--paper);border:1px solid var(--paper-line);border-radius:14px;padding:0;overflow:hidden}
+.calc-band{padding:32px 40px;background:linear-gradient(135deg,var(--charcoal) 0%,var(--charcoal-soft) 100%);color:#FFF;position:relative;overflow:hidden;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.calc-band::before{content:'';position:absolute;top:-30%;right:-10%;width:50%;height:160%;background:radial-gradient(ellipse,rgba(200,32,47,0.18) 0%,transparent 60%);pointer-events:none}
+.calc-band-left{position:relative}
+.calc-band-eye{font-family:var(--mono);font-size:10px;color:rgba(255,255,255,0.7);text-transform:uppercase;letter-spacing:0.14em;margin-bottom:8px}
+.calc-band-num{font-family:var(--display);font-size:80px;font-weight:900;line-height:1;letter-spacing:-0.03em;color:#FFF;margin-bottom:14px;transition:color .3s ease}
+.calc-band-num .ds{font-size:0.5em;vertical-align:top;font-weight:700;margin-right:4px}
+.calc-band-bd{display:flex;gap:24px;flex-wrap:wrap;padding-top:18px;border-top:1px solid rgba(255,255,255,0.15)}
+.calc-bd-item{display:flex;flex-direction:column;gap:2px}
+.calc-bd-lbl{font-family:var(--mono);font-size:9px;color:rgba(255,255,255,0.55);text-transform:uppercase;letter-spacing:0.12em}
+.calc-bd-val{font-family:var(--display);font-size:18px;font-weight:700;color:#FFF}
+.calc-bd-val.none{color:rgba(255,255,255,0.35)}
+
+/* GAUGE */
+.calc-gauge{position:relative;width:220px;height:220px;margin:0 auto}
+.calc-gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge-track{fill:none;stroke:rgba(255,255,255,0.15);stroke-width:14;stroke-linecap:round}
+.gauge-fill{fill:none;stroke:url(#gaugeGrad);stroke-width:14;stroke-linecap:round;stroke-dasharray:0 1000;transition:stroke-dasharray .8s cubic-bezier(0.4,0,0.2,1);filter:drop-shadow(0 0 8px rgba(200,32,47,0.4))}
+.gauge-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.gauge-pct{font-family:var(--display);font-size:36px;font-weight:900;color:#FFF;letter-spacing:-0.02em;line-height:1}
+.gauge-pct-lbl{font-family:var(--mono);font-size:9px;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.7);margin-top:6px;max-width:120px;line-height:1.4}
+
+.calc-controls{padding:36px 40px}
+.calc-controls-head{margin-bottom:24px}
+.calc-controls-title{font-family:var(--display);font-size:22px;font-weight:800;color:var(--charcoal);margin-bottom:6px;letter-spacing:-0.015em}
+.calc-controls-title em{font-style:italic;color:var(--now-red)}
+.calc-controls-sub{font-size:13px;color:var(--pencil);line-height:1.6}
+.calc-paths{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px}
+.calc-path{padding:22px 22px;background:var(--cream-pale);border:1px solid var(--paper-line);border-radius:10px}
+.calc-path-label{font-family:var(--mono);font-size:10px;font-weight:700;color:var(--pencil);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:10px}
+.calc-path-name{font-family:var(--display);font-size:18px;font-weight:700;color:var(--charcoal);margin-bottom:16px}
+.calc-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.calc-opt{padding:12px 10px;background:var(--paper);border:1.5px solid var(--paper-line);border-radius:6px;font-family:var(--body);font-size:12px;font-weight:600;color:var(--charcoal);cursor:pointer;text-align:center;transition:all .15s ease;display:flex;flex-direction:column;gap:3px}
+.calc-opt:hover{border-color:var(--now-red);transform:translateY(-1px)}
+.calc-opt.selected{background:var(--now-red);color:#FFF;border-color:var(--now-red);box-shadow:0 4px 12px rgba(200,32,47,0.25)}
+.calc-path.green .calc-opt.selected{background:var(--leaf-green);border-color:var(--leaf-green);box-shadow:0 4px 12px rgba(45,95,63,0.25)}
+.calc-opt-amt{font-family:var(--display);font-weight:800;font-size:14px;opacity:0.85}
+
+.calc-dual{margin-bottom:24px;padding:24px 28px;background:linear-gradient(135deg,var(--leaf-green-pale) 0%,var(--cream-pale) 100%);border:1px dashed var(--leaf-green-soft);border-radius:10px;display:none}
+.calc-dual.show{display:block;animation:fadeIn .35s ease}
+.calc-dual-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.calc-dual-eye{font-family:var(--script);font-size:18px;color:var(--leaf-green)}
+.calc-dual-title{font-family:var(--display);font-size:17px;font-weight:700;color:var(--charcoal)}
+.calc-dual-options{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.calc-dual-opt{padding:14px 10px;background:var(--paper);border:1.5px solid var(--paper-line);border-radius:6px;cursor:pointer;text-align:center;transition:all .15s ease}
+.calc-dual-opt:hover{border-color:var(--leaf-green);transform:translateY(-1px)}
+.calc-dual-opt.selected{background:var(--leaf-green);border-color:var(--leaf-green);color:#FFF;box-shadow:0 4px 12px rgba(45,95,63,0.25)}
+.calc-dual-opt-rank{font-family:var(--mono);font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;opacity:0.8}
+.calc-dual-opt-amt{font-family:var(--display);font-size:16px;font-weight:800}
+
+.calc-reset{padding:10px 20px;font-family:var(--body);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--pencil);background:transparent;border:1px solid var(--paper-line);border-radius:6px;cursor:pointer;transition:all .2s ease}
+.calc-reset:hover{border-color:var(--now-red);color:var(--now-red)}
+
+/* TOUR */
+.tour-overlay{position:fixed;inset:0;z-index:400;pointer-events:none;opacity:0;transition:opacity .35s ease}
+.tour-overlay.active{pointer-events:auto;opacity:1}
+.tour-spotlight{position:fixed;background:transparent;border-radius:8px;box-shadow:0 0 0 9999px rgba(15,10,5,0.78);pointer-events:none;z-index:401;opacity:0;transition:all .45s cubic-bezier(0.4,0,0.2,1),opacity .25s ease;transition-property:top,left,width,height,opacity}
+.tour-spotlight.active{opacity:1}
+.tour-spotlight::before{content:'';position:absolute;inset:-3px;border:2px solid var(--now-red);border-radius:11px;pointer-events:none;animation:tourRing 2.2s ease-in-out infinite}
+@keyframes tourRing{0%,100%{box-shadow:0 0 0 0 rgba(200,32,47,0.5),0 0 24px rgba(200,32,47,0.2)}50%{box-shadow:0 0 0 10px rgba(200,32,47,0),0 0 24px rgba(200,32,47,0.4)}}
+.tour-tooltip{position:fixed;z-index:402;background:#FFF;border-radius:10px;padding:24px 26px;width:380px;max-width:calc(100vw - 40px);box-shadow:0 24px 64px rgba(0,0,0,0.4),0 8px 24px rgba(0,0,0,0.2);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;transform:translateY(8px)}
+.tour-tooltip.active{opacity:1;pointer-events:auto;transform:translateY(0)}
+.tour-tooltip.centered{top:50%;left:50%;transform:translate(-50%,-50%) translateY(8px)}
+.tour-tooltip.centered.active{transform:translate(-50%,-50%) translateY(0)}
+.tour-tooltip::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--now-red),var(--leaf-green),var(--now-red));border-radius:10px 10px 0 0}
+.tour-tt-step{font-family:var(--mono);font-size:10px;color:var(--pencil);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:10px}
+.tour-tt-step b{color:var(--now-red)}
+.tour-tt-title{font-family:var(--display);font-size:22px;font-weight:800;color:var(--charcoal);line-height:1.2;margin-bottom:10px;letter-spacing:-0.01em}
+.tour-tt-title em{font-style:italic;color:var(--now-red)}
+.tour-tt-body{font-size:13.5px;line-height:1.65;color:var(--pencil);margin-bottom:18px}
+.tour-tt-body b{color:var(--charcoal);font-weight:600}
+.tour-tt-progress{display:flex;gap:5px;margin-bottom:18px}
+.tour-tt-dot{flex:1;height:3px;background:var(--paper-line);border-radius:2px;transition:background .3s ease}
+.tour-tt-dot.done{background:var(--leaf-green-soft)}
+.tour-tt-dot.current{background:var(--now-red)}
+.tour-tt-controls{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tour-tt-skip{background:transparent;border:none;font-family:var(--body);font-size:11px;font-weight:500;color:var(--pencil);cursor:pointer;text-decoration:underline;padding:6px 0}
+.tour-tt-skip:hover{color:var(--now-red)}
+.tour-tt-actions{display:flex;gap:8px}
+.tour-tt-btn{padding:9px 18px;font-family:var(--body);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;border-radius:4px;cursor:pointer;border:1px solid var(--paper-line);background:transparent;color:var(--pencil);transition:all .2s ease}
+.tour-tt-btn:hover:not(:disabled){border-color:var(--charcoal);color:var(--charcoal)}
+.tour-tt-btn:disabled{opacity:0.4;cursor:not-allowed}
+.tour-tt-btn.primary{background:var(--now-red);color:#FFF;border-color:var(--now-red)}
+.tour-tt-btn.primary:hover{background:var(--now-red-deep);border-color:var(--now-red-deep)}
+.tour-tt-close{position:absolute;top:14px;right:14px;background:transparent;border:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--pencil);cursor:pointer;transition:all .2s ease}
+.tour-tt-close:hover{background:var(--cream-deep);color:var(--now-red)}
+.tour-tooltip.welcome{width:460px;padding:32px 36px;text-align:center}
+.tour-tooltip.welcome .tour-tt-title{font-size:30px;margin-bottom:14px}
+.tour-tooltip.welcome .tour-tt-body{font-size:14.5px;margin-bottom:24px}
+.tour-tooltip.welcome .tour-tt-controls{justify-content:center}
+.tour-bloom{font-size:46px;margin-bottom:8px;display:block}
+body.tour-active{overflow:hidden}
+
+/* WELCOME */
+.welcome-overlay{position:fixed;inset:0;z-index:450;background:rgba(15,10,5,0.78);display:none;align-items:center;justify-content:center;padding:24px;opacity:0;transition:opacity .4s ease}
+.welcome-overlay.active{display:flex;opacity:1}
+.welcome-card{background:#FFF;border-radius:14px;padding:42px 44px;width:540px;max-width:100%;max-height:90vh;overflow-y:auto;text-align:center;position:relative;box-shadow:0 32px 80px rgba(0,0,0,0.4);transform:scale(0.94) translateY(20px);transition:transform .5s cubic-bezier(0.34,1.56,0.64,1)}
+.welcome-overlay.active .welcome-card{transform:scale(1) translateY(0)}
+.welcome-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--now-red),var(--leaf-green),var(--now-red));border-radius:14px 14px 0 0}
+.welcome-bloom{font-size:54px;display:block;margin-bottom:8px;animation:welcomeBloom 2s ease-in-out infinite}
+@keyframes welcomeBloom{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(8deg) scale(1.08)}}
+.welcome-eye{font-family:var(--mono);font-size:11px;color:var(--now-red);font-weight:700;text-transform:uppercase;letter-spacing:0.14em;margin-bottom:14px}
+.welcome-title{font-family:var(--display);font-size:32px;font-weight:800;color:var(--charcoal);line-height:1.15;margin-bottom:14px;letter-spacing:-0.015em}
+.welcome-title em{font-style:italic;color:var(--now-red)}
+.welcome-body{font-size:14.5px;color:var(--pencil);line-height:1.7;margin-bottom:24px}
+.welcome-body b{color:var(--charcoal);font-weight:600}
+.welcome-bullets{background:var(--cream-pale);border-radius:8px;padding:18px 22px;margin-bottom:24px;text-align:left}
+.welcome-bullet{display:flex;align-items:flex-start;gap:10px;padding:6px 0;font-size:13px;color:var(--charcoal-soft)}
+.welcome-bullet-icon{color:var(--now-red);font-weight:700;margin-top:1px;flex-shrink:0}
+.welcome-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.welcome-btn{padding:14px 24px;font-family:var(--body);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;border-radius:6px;cursor:pointer;transition:all .2s ease;border:none;display:inline-flex;align-items:center;gap:8px}
+.welcome-btn.primary{background:linear-gradient(135deg,var(--now-red),var(--now-red-deep));color:#FFF;box-shadow:0 6px 18px rgba(200,32,47,0.32)}
+.welcome-btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(200,32,47,0.42)}
+.welcome-btn.secondary{background:transparent;color:var(--pencil);border:1px solid var(--paper-line)}
+.welcome-btn.secondary:hover{border-color:var(--charcoal);color:var(--charcoal)}
+
+/* FAB */
+.fab{position:fixed;bottom:24px;right:24px;width:54px;height:54px;background:linear-gradient(135deg,var(--now-red),var(--now-red-deep));color:#FFF;border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;box-shadow:0 8px 24px rgba(200,32,47,0.35);z-index:90;transition:all .2s ease}
+.fab:hover{transform:scale(1.08)}
+
+/* TOAST */
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(100px);background:var(--charcoal);color:var(--cream-pale);padding:12px 22px;border-radius:6px;font-size:13px;font-weight:500;z-index:300;opacity:0;transition:all .3s ease;pointer-events:none;box-shadow:0 12px 32px rgba(0,0,0,0.25)}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* FOOTER */
+.page-foot{background:var(--charcoal);color:rgba(253,249,240,0.7);padding:50px 32px 40px;margin-top:40px;text-align:center}
+.page-foot-inner{max-width:1280px;margin:0 auto}
+.page-foot h4{font-family:var(--display);font-size:22px;color:#FFF;margin-bottom:8px;font-weight:800}
+.page-foot h4 em{color:var(--leaf-green-soft);font-style:italic}
+.page-foot p{font-size:13px;line-height:1.7;margin-bottom:18px}
+.page-foot-meta{font-family:var(--mono);font-size:10px;color:rgba(253,249,240,0.4);text-transform:uppercase;letter-spacing:0.12em;margin-top:24px;padding-top:24px;border-top:1px solid rgba(253,249,240,0.1)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1080px){
+  .mega-grid{grid-template-columns:1fr;gap:18px}
+  .calc-band{grid-template-columns:1fr;gap:24px;text-align:left}
+  .calc-gauge{margin:0 auto}
+}
+@media(max-width:980px){
+  .hero{padding:48px 20px 30px}
+  .hero-title{font-size:42px}
+  .top-bar-inner{padding:12px 20px}
+  .nav-inner{padding:0 20px}
+  .content{padding:0 20px 60px}
+  .prize-num{font-size:74px}
+  .prize-cap{font-size:18px}
+  .prize-mega{padding:36px 28px}
+  .meta-strip{grid-template-columns:1fr 1fr;gap:0}
+  .meta-cell{border-right:1px solid var(--paper-line);border-bottom:1px solid var(--paper-line)}
+  .meta-cell:nth-child(2),.meta-cell:nth-child(4){border-right:none}
+  .meta-cell:nth-child(3),.meta-cell:nth-child(4){border-bottom:none}
+  .pathways-preview{grid-template-columns:1fr}
+  .dual-strip{grid-template-columns:1fr;gap:18px;padding:32px 28px}
+  .dual-stack{align-items:flex-start}
+  .sec-hero{padding:42px 20px}
+  .sec-hero h1{font-size:32px}
+  .path-detail-band{padding:28px 28px}
+  .path-detail-title{font-size:28px}
+  .path-detail-body,.podium,.path-extras{padding-left:28px;padding-right:28px}
+  .podium{grid-template-columns:1fr;gap:10px}
+  .podium-step.gold{padding:28px 22px}
+  .podium-prize{font-size:30px}
+  .podium-step.gold .podium-prize{font-size:36px}
+  .path-extras{grid-template-columns:1fr}
+  .dual-grid{grid-template-columns:1fr}
+  .qual-flow{grid-template-columns:1fr;gap:8px}
+  .qual-arrow{transform:rotate(90deg);height:24px}
+  .scenarios{grid-template-columns:1fr}
+  .max-earn{grid-template-columns:1fr;gap:16px;padding:28px 24px}
+  .max-earn-num{font-size:60px}
+  .rules-grid{grid-template-columns:1fr}
+  .eligibility{padding:28px 24px}
+  .calc-controls{padding:28px 24px}
+  .calc-paths{grid-template-columns:1fr}
+  .calc-options{grid-template-columns:1fr 1fr}
+  .calc-dual-options{grid-template-columns:1fr 1fr}
+  .calc-band-num{font-size:60px}
+  .calc-band{padding:28px 28px}
+  .block-title{font-size:26px}
+  .section-title{font-size:28px}
+  .block-kicker{display:none}
+  .content-block{padding:40px 0}
+  .tm-status,.top-meta{display:none}
+  .tour-trigger .tt-full{display:none}
+  .dual-title{font-size:26px}
+  .dual-stack-num{font-size:42px}
+  .budget-row{padding:14px 18px;gap:12px}
+  .leaf-deco{display:none}
+}
+@media(max-width:560px){
+  .hero-title{font-size:32px}
+  .prize-num{font-size:56px}
+  .prize-cap{font-size:16px}
+  .meta-val{font-size:22px}
+  .meta-strip{grid-template-columns:1fr}
+  .meta-cell{border-right:none}
+  .ppath{padding:24px 22px}
+  .ppath-name{font-size:24px}
+  .calc-band-num{font-size:46px}
+  .calc-band-bd{gap:14px}
+  .calc-bd-val{font-size:14px}
+  .calc-dual-options{grid-template-columns:1fr}
+  .welcome-card{padding:28px 22px}
+  .welcome-title{font-size:22px}
+  .max-earn-num{font-size:48px}
+}
+
+button:focus-visible,a:focus-visible,.elig-check:focus-visible{outline:2px solid var(--now-red);outline-offset:2px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- WELCOME MODAL -->
+<div class="welcome-overlay" id="welcomeOverlay">
+  <div class="welcome-card">
+    <span class="welcome-bloom">🏆</span>
+    <div class="welcome-eye">NOW Foods × TikTok Shop · Creator Challenge</div>
+    <h2 class="welcome-title">Welcome — want a quick <em>tour?</em></h2>
+    <p class="welcome-body">Your interactive brief for the <b>NOW Foods Creator Challenge</b> — $25,000 total prize pool, two pathways, three winners each, plus a dual-winner bonus pool. Here's what's inside:</p>
+    <div class="welcome-bullets">
+      <div class="welcome-bullet"><span class="welcome-bullet-icon">✓</span><div><b>Budget visualization</b> — where every dollar of $25K goes</div></div>
+      <div class="welcome-bullet"><span class="welcome-bullet-icon">✓</span><div><b>Pathway deep dives</b> — Video Volume vs Highest GMV</div></div>
+      <div class="welcome-bullet"><span class="welcome-bullet-icon">✓</span><div><b>Dual-winner bonus</b> mechanics + scenario explorer</div></div>
+      <div class="welcome-bullet"><span class="welcome-bullet-icon">✓</span><div><b>Live prize calculator</b> with animated gauge</div></div>
+      <div class="welcome-bullet"><span class="welcome-bullet-icon">✓</span><div><b>Rules & eligibility checker</b> — verify you qualify</div></div>
+    </div>
+    <div class="welcome-actions">
+      <button class="welcome-btn primary" onclick="closeWelcomeAndStartTour()"><span>▶</span><span>Take the Tour</span></button>
+      <button class="welcome-btn secondary" onclick="closeWelcome()">I'll explore on my own</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOUR -->
+<div class="tour-overlay" id="tourOverlay" onclick="closeTourBackdrop(event)"></div>
+<div class="tour-spotlight" id="tourSpotlight"></div>
+<div class="tour-tooltip" id="tourTooltip">
+  <button class="tour-tt-close" onclick="endTour()" aria-label="Close tour">×</button>
+  <div class="tour-tt-step" id="tourStep"></div>
+  <h3 class="tour-tt-title" id="tourTitle"></h3>
+  <div class="tour-tt-body" id="tourBody"></div>
+  <div class="tour-tt-progress" id="tourProgress"></div>
+  <div class="tour-tt-controls">
+    <button class="tour-tt-skip" onclick="endTour()">Skip tour</button>
+    <div class="tour-tt-actions">
+      <button class="tour-tt-btn" id="tourPrev" onclick="tourPrev()">← Back</button>
+      <button class="tour-tt-btn primary" id="tourNext" onclick="tourNext()">Next →</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="brand-mark">
+      <div class="brand-logo">NOW</div>
+      <div class="brand-mark-text">
+        <div class="bm-top">NOW Foods</div>
+        <div class="bm-sub"><b>×</b> TikTok Shop · Creator Challenge</div>
+      </div>
+    </div>
+    <button class="tour-trigger" id="tourTrigger" onclick="startTour()" aria-label="Take the guided tour">
+      <span>▶</span><span class="tt-full">New here? Take the tour</span>
+    </button>
+    <div class="top-meta">
+      <span class="tm-status"><span class="tm-dot"></span>Live Brief</span>
+      <span>$25K Pool</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav-wrap">
+  <div class="nav-inner">
+    <button class="nav-tab active" data-s="overview">Overview<span class="nav-dot"></span></button>
+    <button class="nav-tab" data-s="pathways">The Pathways<span class="nav-dot"></span></button>
+    <button class="nav-tab" data-s="dual">Dual Bonus<span class="nav-dot"></span></button>
+    <button class="nav-tab" data-s="scenarios">Scenarios<span class="nav-dot"></span></button>
+    <button class="nav-tab" data-s="rules">Rules<span class="nav-dot"></span></button>
+    <button class="nav-tab" data-s="calc">Prize Calculator<span class="nav-dot"></span></button>
+  </div>
+</nav>
+
+<!-- OVERVIEW -->
+<div class="section active" id="overview">
+  <div class="hero">
+    <svg class="leaf-deco l1" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M20 4 Q30 12 30 22 Q30 32 20 36 Q10 32 10 22 Q10 12 20 4 Z M20 4 L20 36" fill="currentColor" stroke="#1F4A2C" stroke-width="0.5"/></svg>
+    <svg class="leaf-deco l2" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M20 4 Q30 12 30 22 Q30 32 20 36 Q10 32 10 22 Q10 12 20 4 Z" fill="currentColor"/></svg>
+    <svg class="leaf-deco l3" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M20 4 Q30 12 30 22 Q30 32 20 36 Q10 32 10 22 Q10 12 20 4 Z" fill="currentColor"/></svg>
+    <svg class="leaf-deco l4" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M20 4 Q30 12 30 22 Q30 32 20 36 Q10 32 10 22 Q10 12 20 4 Z" fill="currentColor"/></svg>
+
+    <div class="hero-eyebrow">TikTok Shop US · Creator Challenge</div>
+    <h1 class="hero-title">Two pathways to win.<br><em>One total</em> prize pool.</h1>
+    <p class="hero-sub">The <b>NOW Foods Creator Challenge</b> rewards creators who drive volume <i>or</i> revenue — and an exclusive bonus pool for those who do <b>both</b>. Three winners per pathway, plus dual-winner bonuses on top.</p>
+
+    <div class="mega-grid">
+      <div class="prize-mega" id="prizeMega">
+        <div class="prize-eye">Total Prize Pool</div>
+        <div class="prize-num"><span class="dollar">$</span><span id="megaNum">25,000</span></div>
+        <div class="prize-cap">Across <em>2 pathways</em>, <em>3 winners each</em>, plus a dedicated dual-winner bonus pool.</div>
+      </div>
+
+      <div class="donut-card" id="donutCard">
+        <div class="donut-eye">Where the $25K goes</div>
+        <div class="donut-title">Budget allocation</div>
+        <div class="donut-wrap">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="76" fill="none" stroke="#F5EFE0" stroke-width="28"/>
+            <circle cx="100" cy="100" r="76" fill="none" stroke="#C8202F" stroke-width="28" stroke-dasharray="171.92 477.52" stroke-dashoffset="0" id="donutVol"/>
+            <circle cx="100" cy="100" r="76" fill="none" stroke="#2D5F3F" stroke-width="28" stroke-dasharray="171.92 477.52" stroke-dashoffset="-171.92" id="donutGmv"/>
+            <circle cx="100" cy="100" r="76" fill="none" stroke="#C7A961" stroke-width="28" stroke-dasharray="133.71 477.52" stroke-dashoffset="-343.84" id="donutDual"/>
+          </svg>
+          <div class="donut-center">
+            <div class="donut-total">$25K</div>
+            <div class="donut-cap">3 buckets</div>
+          </div>
+        </div>
+        <div class="donut-legend">
+          <div class="donut-leg"><span class="donut-leg-dot red"></span><span class="donut-leg-name">Video Volume</span><span class="donut-leg-val">$9K</span></div>
+          <div class="donut-leg"><span class="donut-leg-dot green"></span><span class="donut-leg-name">Highest GMV</span><span class="donut-leg-val">$9K</span></div>
+          <div class="donut-leg"><span class="donut-leg-dot gold"></span><span class="donut-leg-name">Dual Bonus</span><span class="donut-leg-val">$7K</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="meta-strip" id="metaStrip">
+      <div class="meta-cell">
+        <div class="meta-lbl">Total Pool</div>
+        <div class="meta-val"><em>$25K</em></div>
+        <div class="meta-cap">Across all prizes & bonuses</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-lbl">Pathways</div>
+        <div class="meta-val"><em>2</em></div>
+        <div class="meta-cap">Video Volume · Highest GMV</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-lbl">Winners</div>
+        <div class="meta-val"><em>3</em> per path</div>
+        <div class="meta-cap">1st / 2nd / 3rd place</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-lbl">Min To Qualify</div>
+        <div class="meta-val"><em>3</em> videos</div>
+        <div class="meta-cap">Tagged with NOW Foods</div>
+      </div>
+    </div>
+
+    <div class="section-eyebrow">Section · Pathway Preview</div>
+    <h2 class="section-title">Two ways to <em>win</em></h2>
+
+    <div class="pathways-preview" id="pathwaysPreview">
+      <div class="ppath" onclick="goTo('pathways')" tabindex="0" role="button" aria-label="Open Video Volume pathway details" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();goTo('pathways');}">
+        <div class="ppath-num">Pathway 01</div>
+        <div class="ppath-name">Video Volume</div>
+        <div class="ppath-desc">Ranked by the <b>number</b> of qualifying shoppable videos posted during the challenge window.</div>
+        <div class="ppath-pool">
+          <span class="ppath-pool-lbl">Prize Pool</span>
+          <span class="ppath-pool-val">$9,000</span>
+        </div>
+        <div class="ppath-prizes">
+          <div class="ppath-prize"><span class="ppath-prize-rank">🥇 1st · Most videos</span><span class="ppath-prize-amt">$5,000</span></div>
+          <div class="ppath-prize"><span class="ppath-prize-rank">🥈 2nd · 2nd most</span><span class="ppath-prize-amt">$2,500</span></div>
+          <div class="ppath-prize"><span class="ppath-prize-rank">🥉 3rd · 3rd most</span><span class="ppath-prize-amt">$1,500</span></div>
+        </div>
+        <div class="ppath-cta"><span>See pathway details</span><span>→</span></div>
+      </div>
+
+      <div class="ppath green" onclick="goTo('pathways')" tabindex="0" role="button" aria-label="Open Highest GMV pathway details" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();goTo('pathways');}">
+        <div class="ppath-num">Pathway 02</div>
+        <div class="ppath-name">Highest GMV Driver</div>
+        <div class="ppath-desc">Ranked by <b>total attributed GMV</b> (gross merchandise value) generated during the challenge window.</div>
+        <div class="ppath-pool">
+          <span class="ppath-pool-lbl">Prize Pool</span>
+          <span class="ppath-pool-val">$9,000</span>
+        </div>
+        <div class="ppath-prizes">
+          <div class="ppath-prize"><span class="ppath-prize-rank">🥇 1st · Highest GMV</span><span class="ppath-prize-amt">$5,000</span></div>
+          <div class="ppath-prize"><span class="ppath-prize-rank">🥈 2nd · 2nd highest</span><span class="ppath-prize-amt">$2,500</span></div>
+          <div class="ppath-prize"><span class="ppath-prize-rank">🥉 3rd · 3rd highest</span><span class="ppath-prize-amt">$1,500</span></div>
+        </div>
+        <div class="ppath-cta"><span>See pathway details</span><span>→</span></div>
+      </div>
+    </div>
+
+    <div class="dual-strip" id="dualStrip" onclick="goTo('dual')" role="button" tabindex="0" aria-label="Open dual bonus section">
+      <div class="dual-strip-text">
+        <div class="dual-eye">Bonus pool · $7,000 reserved</div>
+        <h2 class="dual-title">Win in <em>both pathways</em> — earn more.</h2>
+        <p class="dual-body">Top 3 in BOTH the Video Volume and Highest GMV pathways? You earn <b>both individual prizes</b>, plus a <b>dual-winner bonus</b> from a dedicated $7,000 pool. This rewards versatility — creators who drive volume <i>and</i> revenue.</p>
+      </div>
+      <div class="dual-stack">
+        <div class="dual-stack-num">+$7,000</div>
+        <div class="dual-stack-cap">Total dual bonus pool</div>
+        <div class="dual-stack-num" style="font-size:24px;margin-top:8px;color:rgba(255,255,255,0.85)">$4K · $2K · $1K</div>
+        <div class="dual-stack-cap">Three bonuses</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PATHWAYS -->
+<div class="section" id="pathways">
+  <div class="sec-hero red-bg">
+    <div class="sec-hero-inner">
+      <div class="sec-hero-eye">Section 02 · Pathway Mechanics</div>
+      <h1>The two <em>pathways</em></h1>
+      <p>Two ways to compete on the same challenge window. Each pathway has its own $9,000 prize pool with three winners. Pick the one that fits your content style, or go after both — that unlocks the dual-winner bonus pool.</p>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">01 /</div>
+        <h2 class="block-title">Pathway <em>deep dives</em></h2>
+        <div class="block-kicker">— each path, in full detail</div>
+      </div>
+
+      <div class="path-detail" id="pathVolume">
+        <div class="path-detail-band">
+          <div class="path-detail-head">
+            <span class="path-detail-badge">🎬 Pathway 01</span>
+          </div>
+          <h2 class="path-detail-title">Video Volume</h2>
+          <div class="path-detail-pool">Prize pool · <b>$9,000</b></div>
+        </div>
+        <div class="path-detail-body"><b>Ranked by the number of qualifying shoppable videos posted during the challenge window.</b> Creators who consistently show up and publish the most TikTok Shop content win. Built for high-output creators who can maintain a steady posting cadence across the challenge window.</div>
+
+        <div class="podium">
+          <div class="podium-step silver">
+            <div class="podium-rank">🥈 Silver · 2nd Place</div>
+            <span class="podium-trophy">🥈</span>
+            <div class="podium-prize">$2,500</div>
+            <div class="podium-desc">2nd most videos</div>
+          </div>
+          <div class="podium-step gold">
+            <div class="podium-rank">🥇 Gold · 1st Place</div>
+            <span class="podium-trophy">🏆</span>
+            <div class="podium-prize">$5,000</div>
+            <div class="podium-desc">Most qualifying videos</div>
+          </div>
+          <div class="podium-step bronze">
+            <div class="podium-rank">🥉 Bronze · 3rd Place</div>
+            <span class="podium-trophy">🥉</span>
+            <div class="podium-prize">$1,500</div>
+            <div class="podium-desc">3rd most videos</div>
+          </div>
+        </div>
+
+        <div class="path-extras">
+          <div class="path-extra metric">
+            <span class="path-extra-icon">📊</span>
+            <div class="path-extra-content">
+              <h4>How it's ranked</h4>
+              <p>By <b>number of qualifying shoppable videos posted</b> during the challenge window. Each qualifying video must tag a NOW Foods TikTok Shop product.</p>
+            </div>
+          </div>
+          <div class="path-extra tie">
+            <span class="path-extra-icon">⚖️</span>
+            <div class="path-extra-content">
+              <h4>Tiebreaker</h4>
+              <p><b>Highest views on most recent video wins.</b> If two creators post the same number of videos, the one whose latest post has more views takes the higher rank.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="path-detail green" id="pathGMV">
+        <div class="path-detail-band">
+          <div class="path-detail-head">
+            <span class="path-detail-badge">💰 Pathway 02</span>
+          </div>
+          <h2 class="path-detail-title">Highest GMV Driver</h2>
+          <div class="path-detail-pool">Prize pool · <b>$9,000</b></div>
+        </div>
+        <div class="path-detail-body"><b>Ranked by total attributed gross merchandise value generated during the challenge window.</b> Creators whose videos drive the most actual sales win. Built for conversion-focused creators who can move product through demos, hauls, and high-intent content.</div>
+
+        <div class="podium">
+          <div class="podium-step silver">
+            <div class="podium-rank">🥈 Silver · 2nd Place</div>
+            <span class="podium-trophy">🥈</span>
+            <div class="podium-prize">$2,500</div>
+            <div class="podium-desc">2nd highest GMV</div>
+          </div>
+          <div class="podium-step gold">
+            <div class="podium-rank">🥇 Gold · 1st Place</div>
+            <span class="podium-trophy">🏆</span>
+            <div class="podium-prize">$5,000</div>
+            <div class="podium-desc">Highest attributed GMV</div>
+          </div>
+          <div class="podium-step bronze">
+            <div class="podium-rank">🥉 Bronze · 3rd Place</div>
+            <span class="podium-trophy">🥉</span>
+            <div class="podium-prize">$1,500</div>
+            <div class="podium-desc">3rd highest GMV</div>
+          </div>
+        </div>
+
+        <div class="path-extras">
+          <div class="path-extra metric">
+            <span class="path-extra-icon">📊</span>
+            <div class="path-extra-content">
+              <h4>How it's ranked</h4>
+              <p>By <b>total attributed gross merchandise value</b> generated during the challenge window. Sales must come through the creator's tagged TikTok Shop content.</p>
+            </div>
+          </div>
+          <div class="path-extra tie">
+            <span class="path-extra-icon">⚖️</span>
+            <div class="path-extra-content">
+              <h4>Tiebreaker</h4>
+              <p><b>Earliest video posted date wins.</b> If two creators are tied on attributed GMV, the one who posted their video earliest takes the higher rank.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">02 /</div>
+        <h2 class="block-title">Budget <em>breakdown</em></h2>
+        <div class="block-kicker">— full transparency</div>
+      </div>
+      <div class="budget-table">
+        <div class="budget-row">
+          <div class="budget-label"><span class="budget-tag red"></span>Video Volume pathway (1st–3rd)</div>
+          <div class="budget-amt">$9,000</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label"><span class="budget-tag green"></span>Highest GMV pathway (1st–3rd)</div>
+          <div class="budget-amt">$9,000</div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-label"><span class="budget-tag gold"></span>Dual pathway bonus pool (3 bonuses)</div>
+          <div class="budget-amt">$7,000</div>
+        </div>
+        <div class="budget-row total">
+          <div class="budget-label"><b>Total prize pool</b></div>
+          <div class="budget-amt">$25,000</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- DUAL -->
+<div class="section" id="dual">
+  <div class="sec-hero green-bg">
+    <div class="sec-hero-inner">
+      <div class="sec-hero-eye">Section 03 · The Multiplier</div>
+      <h1>Win in both — <em>earn the bonus</em></h1>
+      <p>If you place in the top 3 of <i>both</i> pathways, you don't just collect both individual prizes — you also unlock an exclusive dual-winner bonus from the $7,000 dual pool. This rewards versatility: creators who drive both volume and revenue.</p>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">01 /</div>
+        <h2 class="block-title">How dual <em>qualification</em> works</h2>
+        <div class="block-kicker">— top 3 in both = unlock</div>
+      </div>
+      <div class="qual-flow">
+        <div class="qual-step pri">
+          <div class="qual-num">Step 01</div>
+          <span class="qual-icon">🎬</span>
+          <div class="qual-text">Top 3 in Video Volume</div>
+          <div class="qual-sub">$5K, $2.5K, or $1.5K</div>
+        </div>
+        <div class="qual-arrow">+</div>
+        <div class="qual-step sec">
+          <div class="qual-num">Step 02</div>
+          <span class="qual-icon">💰</span>
+          <div class="qual-text">Top 3 in Highest GMV</div>
+          <div class="qual-sub">$5K, $2.5K, or $1.5K</div>
+        </div>
+        <div class="qual-arrow">=</div>
+        <div class="qual-step result">
+          <div class="qual-num">Unlocked</div>
+          <span class="qual-icon">🏆</span>
+          <div class="qual-text">Dual Bonus</div>
+          <div class="qual-sub">+$4K, +$2K, or +$1K</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">02 /</div>
+        <h2 class="block-title">The three dual <em>bonuses</em></h2>
+        <div class="block-kicker">— stacked on top of pathway prizes</div>
+      </div>
+
+      <div class="dual-grid" id="dualGrid">
+        <div class="dual-card top">
+          <div class="dual-rank">⭐ Dual Winner #1</div>
+          <span class="dual-icon">🥇</span>
+          <div class="dual-amt"><span class="plus">+$</span>4,000</div>
+          <div class="dual-cap">Top dual-pathway bonus, added on top of both pathway prizes earned.</div>
+        </div>
+        <div class="dual-card">
+          <div class="dual-rank">Dual Winner #2</div>
+          <span class="dual-icon">🥈</span>
+          <div class="dual-amt"><span class="plus">+$</span>2,000</div>
+          <div class="dual-cap">Second dual-pathway bonus, stacked on top of pathway earnings.</div>
+        </div>
+        <div class="dual-card">
+          <div class="dual-rank">Dual Winner #3</div>
+          <span class="dual-icon">🥉</span>
+          <div class="dual-amt"><span class="plus">+$</span>1,000</div>
+          <div class="dual-cap">Third dual-pathway bonus, stacked on top of pathway earnings.</div>
+        </div>
+      </div>
+
+      <div class="max-earn">
+        <div class="max-earn-left">
+          <div class="max-earn-eye">Maximum possible earnings</div>
+          <h3 class="max-earn-title">A single creator could win up to $14,000</h3>
+          <div class="max-earn-note">By placing <b>1st in both pathways</b> AND earning the <b>top dual-winner bonus</b>: $5,000 + $5,000 + $4,000 = the maximum stack.</div>
+        </div>
+        <div class="max-earn-num"><span class="ds">$</span>14,000</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SCENARIOS -->
+<div class="section" id="scenarios">
+  <div class="sec-hero red-bg">
+    <div class="sec-hero-inner">
+      <div class="sec-hero-eye">Section 04 · Scenario Explorer</div>
+      <h1>Pre-built <em>winning scenarios</em></h1>
+      <p>Six concrete examples of how prizes stack up depending on how a creator places across both pathways. All math derived directly from the challenge prize structure — no estimates or projections.</p>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">01 /</div>
+        <h2 class="block-title">Single-pathway <em>winners</em></h2>
+        <div class="block-kicker">— specialists who dominate one</div>
+      </div>
+      <div class="scenarios">
+        <div class="scen">
+          <div class="scen-num">Scenario A</div>
+          <div class="scen-title">The Volume Specialist</div>
+          <div class="scen-desc">Posts the most qualifying videos but doesn't crack the top 3 in GMV.</div>
+          <div class="scen-math">
+            🥇 1st · Video Volume: <span class="num">$5,000</span><br>
+            GMV: <span class="num">$0</span>
+          </div>
+          <div class="scen-total">
+            <span class="scen-total-lbl">Total</span>
+            <span class="scen-total-val">$5,000</span>
+          </div>
+        </div>
+        <div class="scen">
+          <div class="scen-num">Scenario B</div>
+          <div class="scen-title">The Conversion Pro</div>
+          <div class="scen-desc">Drives the highest attributed GMV but doesn't crack the top 3 in video volume.</div>
+          <div class="scen-math">
+            Volume: <span class="num">$0</span><br>
+            🥇 1st · Highest GMV: <span class="num">$5,000</span>
+          </div>
+          <div class="scen-total">
+            <span class="scen-total-lbl">Total</span>
+            <span class="scen-total-val">$5,000</span>
+          </div>
+        </div>
+        <div class="scen">
+          <div class="scen-num">Scenario C</div>
+          <div class="scen-title">The Steady Earner</div>
+          <div class="scen-desc">Cracks 3rd place in one pathway only.</div>
+          <div class="scen-math">
+            🥉 3rd · Video Volume: <span class="num">$1,500</span><br>
+            GMV: <span class="num">$0</span>
+          </div>
+          <div class="scen-total">
+            <span class="scen-total-lbl">Total</span>
+            <span class="scen-total-val">$1,500</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">02 /</div>
+        <h2 class="block-title">Dual-pathway <em>winners</em></h2>
+        <div class="block-kicker">— unlock the bonus stack</div>
+      </div>
+      <div class="scenarios">
+        <div class="scen">
+          <div class="scen-num">Scenario D</div>
+          <div class="scen-title">The Dual Bronze</div>
+          <div class="scen-desc">3rd place in both pathways and the 3rd dual winner.</div>
+          <div class="scen-math">
+            🥉 3rd · Video Volume: <span class="num">$1,500</span><br>
+            🥉 3rd · Highest GMV: <span class="num">$1,500</span><br>
+            +#3 Dual Bonus: <span class="num">$1,000</span>
+          </div>
+          <div class="scen-total">
+            <span class="scen-total-lbl">Total</span>
+            <span class="scen-total-val">$4,000</span>
+          </div>
+        </div>
+        <div class="scen">
+          <div class="scen-num">Scenario E</div>
+          <div class="scen-title">The Dual Silver</div>
+          <div class="scen-desc">2nd place in both pathways and the 2nd dual winner.</div>
+          <div class="scen-math">
+            🥈 2nd · Video Volume: <span class="num">$2,500</span><br>
+            🥈 2nd · Highest GMV: <span class="num">$2,500</span><br>
+            +#2 Dual Bonus: <span class="num">$2,000</span>
+          </div>
+          <div class="scen-total">
+            <span class="scen-total-lbl">Total</span>
+            <span class="scen-total-val">$7,000</span>
+          </div>
+        </div>
+        <div class="scen featured">
+          <div class="scen-num">Scenario F</div>
+          <div class="scen-title">The Dual Champion</div>
+          <div class="scen-desc">1st place in both pathways AND the top dual-winner bonus. The maximum possible payout.</div>
+          <div class="scen-math">
+            🥇 1st · Video Volume: <span class="num">$5,000</span><br>
+            🥇 1st · Highest GMV: <span class="num">$5,000</span><br>
+            +#1 Dual Bonus: <span class="num">$4,000</span>
+          </div>
+          <div class="scen-total">
+            <span class="scen-total-lbl">Total · Max</span>
+            <span class="scen-total-val">$14,000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- RULES -->
+<div class="section" id="rules">
+  <div class="sec-hero red-bg">
+    <div class="sec-hero-inner">
+      <div class="sec-hero-eye">Section 05 · Eligibility & Rules</div>
+      <h1>Rules & <em>eligibility</em></h1>
+      <p>The challenge has a minimum participation bar and clear tagging requirements. Use the interactive eligibility checker below to confirm you qualify before competing.</p>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">01 /</div>
+        <h2 class="block-title">Challenge <em>rules</em></h2>
+        <div class="block-kicker">— verbatim from the doc</div>
+      </div>
+
+      <div class="rules-grid">
+        <div class="rule-card">
+          <div class="rule-card-icon">🎬</div>
+          <div class="rule-card-eye">Rule 01 · Entry threshold</div>
+          <div class="rule-card-title">Minimum video requirement</div>
+          <div class="rule-card-body"><b>3 qualifying videos to be eligible.</b> Both pathways have the same minimum entry bar — no exceptions.</div>
+        </div>
+
+        <div class="rule-card">
+          <div class="rule-card-icon green">🏷️</div>
+          <div class="rule-card-eye">Rule 02 · Tagging</div>
+          <div class="rule-card-title">Product requirement</div>
+          <div class="rule-card-body">Every qualifying video must <b>tag a NOW Foods TikTok Shop product.</b> Untagged videos won't count toward your video volume or attributed GMV.</div>
+        </div>
+
+        <div class="rule-card">
+          <div class="rule-card-icon gold">⚖️</div>
+          <div class="rule-card-eye">Rule 03 · Tiebreaker</div>
+          <div class="rule-card-title">Tiebreaker — Video Volume</div>
+          <div class="rule-card-body">If two creators are tied on video count, the creator with the <b>highest views on their most recent video</b> wins.</div>
+        </div>
+
+        <div class="rule-card">
+          <div class="rule-card-icon gold">⚖️</div>
+          <div class="rule-card-eye">Rule 04 · Tiebreaker</div>
+          <div class="rule-card-title">Tiebreaker — GMV</div>
+          <div class="rule-card-body">If two creators are tied on attributed GMV, the creator with the <b>earliest video posted date</b> wins.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <div class="block-header">
+        <div class="block-num">02 /</div>
+        <h2 class="block-title">Eligibility <em>checker</em></h2>
+        <div class="block-kicker">— tick before you submit</div>
+      </div>
+
+      <div class="eligibility" id="eligBlock">
+        <div class="elig-head">
+          <div class="elig-head-left">
+            <h3>Am I eligible?</h3>
+            <p>Tap each item that applies to you. Progress saves in your browser automatically.</p>
+          </div>
+          <div class="elig-status">
+            <div class="elig-ring" id="eligRing">
+              <div class="elig-ring-inner" id="eligScore">0/3</div>
+            </div>
+            <div class="elig-msg" id="eligMsg">Tap to begin</div>
+          </div>
+        </div>
+
+        <div class="elig-check" data-id="e1" role="checkbox" aria-checked="false" tabindex="0">
+          <div class="elig-checkbox"></div>
+          <div class="elig-text">I have posted (or plan to post) <b>3 or more qualifying shoppable videos</b> during the challenge window.</div>
+        </div>
+        <div class="elig-check" data-id="e2" role="checkbox" aria-checked="false" tabindex="0">
+          <div class="elig-checkbox"></div>
+          <div class="elig-text">Every qualifying video I count <b>tags a NOW Foods TikTok Shop product</b>.</div>
+        </div>
+        <div class="elig-check" data-id="e3" role="checkbox" aria-checked="false" tabindex="0">
+          <div class="elig-checkbox"></div>
+          <div class="elig-text">I understand the tiebreaker rules: <b>highest recent-video views</b> for Video Volume; <b>earliest post date</b> for GMV.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- CALCULATOR -->
+<div class="section" id="calc">
+  <div class="sec-hero red-bg">
+    <div class="sec-hero-inner">
+      <div class="sec-hero-eye">Section 06 · Live Prize Calculator</div>
+      <h1>What could <em>you win?</em></h1>
+      <p>Pick a placement in each pathway. If you qualify for a dual-winner bonus, choose one. The total stacks up live, and the gauge fills as a percentage of the maximum possible payout ($14,000).</p>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="content-block">
+      <div class="calc-block">
+        <div class="calc-band">
+          <div class="calc-band-left">
+            <div class="calc-band-eye">Your projected winnings</div>
+            <div class="calc-band-num"><span class="ds">$</span><span id="calcTotal">0</span></div>
+            <div class="calc-band-bd">
+              <div class="calc-bd-item">
+                <div class="calc-bd-lbl">Video Volume</div>
+                <div class="calc-bd-val none" id="calcVol">$0</div>
+              </div>
+              <div class="calc-bd-item">
+                <div class="calc-bd-lbl">Highest GMV</div>
+                <div class="calc-bd-val none" id="calcGmv">$0</div>
+              </div>
+              <div class="calc-bd-item">
+                <div class="calc-bd-lbl">Dual Bonus</div>
+                <div class="calc-bd-val none" id="calcDualVal">$0</div>
+              </div>
+            </div>
+          </div>
+          <div class="calc-gauge">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#E13E4D"/>
+                  <stop offset="50%" stop-color="#C8202F"/>
+                  <stop offset="100%" stop-color="#A11D26"/>
+                </linearGradient>
+              </defs>
+              <circle class="gauge-track" cx="100" cy="100" r="84" stroke-dasharray="395.84 1000"/>
+              <circle class="gauge-fill" cx="100" cy="100" r="84" id="gaugeFill"/>
+            </svg>
+            <div class="gauge-center">
+              <div class="gauge-pct" id="gaugePct">0%</div>
+              <div class="gauge-pct-lbl">of max ($14K)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-controls">
+          <div class="calc-controls-head">
+            <h2 class="calc-controls-title">Build your <em>winning scenario</em></h2>
+            <p class="calc-controls-sub">Select a placement in each pathway. If you land in the top 3 of both, the dual-winner bonus section unlocks. The result updates instantly.</p>
+          </div>
+
+          <div class="calc-paths">
+            <div class="calc-path">
+              <div class="calc-path-label">Pathway 01</div>
+              <div class="calc-path-name">🎬 Video Volume</div>
+              <div class="calc-options">
+                <button class="calc-opt" data-path="vol" data-rank="0" data-amt="0">Not in top 3<span class="calc-opt-amt">$0</span></button>
+                <button class="calc-opt" data-path="vol" data-rank="3" data-amt="1500">🥉 3rd place<span class="calc-opt-amt">$1,500</span></button>
+                <button class="calc-opt" data-path="vol" data-rank="2" data-amt="2500">🥈 2nd place<span class="calc-opt-amt">$2,500</span></button>
+                <button class="calc-opt" data-path="vol" data-rank="1" data-amt="5000">🥇 1st place<span class="calc-opt-amt">$5,000</span></button>
+              </div>
+            </div>
+
+            <div class="calc-path green">
+              <div class="calc-path-label">Pathway 02</div>
+              <div class="calc-path-name">💰 Highest GMV</div>
+              <div class="calc-options">
+                <button class="calc-opt" data-path="gmv" data-rank="0" data-amt="0">Not in top 3<span class="calc-opt-amt">$0</span></button>
+                <button class="calc-opt" data-path="gmv" data-rank="3" data-amt="1500">🥉 3rd place<span class="calc-opt-amt">$1,500</span></button>
+                <button class="calc-opt" data-path="gmv" data-rank="2" data-amt="2500">🥈 2nd place<span class="calc-opt-amt">$2,500</span></button>
+                <button class="calc-opt" data-path="gmv" data-rank="1" data-amt="5000">🥇 1st place<span class="calc-opt-amt">$5,000</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-dual" id="calcDual">
+            <div class="calc-dual-head">
+              <span class="calc-dual-eye">✨ Unlocked!</span>
+              <span class="calc-dual-title">You qualify for a dual-winner bonus — pick one</span>
+            </div>
+            <div class="calc-dual-options">
+              <button class="calc-dual-opt" data-dual="0" data-amt="0"><div class="calc-dual-opt-rank">No bonus</div><div class="calc-dual-opt-amt">$0</div></button>
+              <button class="calc-dual-opt" data-dual="3" data-amt="1000"><div class="calc-dual-opt-rank">Dual #3</div><div class="calc-dual-opt-amt">+$1,000</div></button>
+              <button class="calc-dual-opt" data-dual="2" data-amt="2000"><div class="calc-dual-opt-rank">Dual #2</div><div class="calc-dual-opt-amt">+$2,000</div></button>
+              <button class="calc-dual-opt" data-dual="1" data-amt="4000"><div class="calc-dual-opt-rank">Dual #1</div><div class="calc-dual-opt-amt">+$4,000</div></button>
+            </div>
+          </div>
+
+          <button class="calc-reset" onclick="resetCalc()">↻ Reset calculator</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- HELP FAB -->
+<button class="fab" id="helpFab" onclick="startTour()" aria-label="Open guided tour" title="Open guided tour">?</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- FOOTER -->
+<div class="page-foot">
+  <div class="page-foot-inner">
+    <h4>NOW Foods × TikTok Shop · <em>Creator Challenge</em></h4>
+    <p>$25,000 prize pool · 2 pathways · 3 winners per pathway · Dual-winner bonuses. Built strictly from the official challenge doc — no fabricated info, no placeholder claims.</p>
+    <div class="page-foot-meta">v2.0 · Interactive brief · Source: official challenge doc</div>
+  </div>
+</div>
+
+<script>
+// SECTION NAV
+var sectionOrder=['overview','pathways','dual','scenarios','rules','calc'];
+var isTransitioning=false;
+function goTo(id){
+  if(isTransitioning)return;
+  var cur=document.querySelector('.section.active');
+  var tgt=document.getElementById(id);
+  if(!tgt||(cur&&cur.id===id))return;
+  isTransitioning=true;
+  if(cur){
+    cur.style.opacity='0';cur.style.transform='translate3d(0,-12px,0)';
+    setTimeout(function(){
+      cur.classList.remove('active');cur.style.cssText='';
+      tgt.classList.add('active');
+      window.scrollTo({top:0,behavior:'smooth'});
+      isTransitioning=false;
+    },200);
+  }else{tgt.classList.add('active');isTransitioning=false;}
+  document.querySelectorAll('.nav-tab').forEach(function(t){t.classList.toggle('active',t.dataset.s===id);});
+}
+document.querySelectorAll('.nav-tab').forEach(function(t){t.addEventListener('click',function(){goTo(this.dataset.s);});});
+document.addEventListener('keydown',function(e){
+  if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA')return;
+  if(typeof tourState!=='undefined'&&tourState.active)return;
+  var w=document.getElementById('welcomeOverlay');
+  if(w&&w.classList.contains('active'))return;
+  var cur=document.querySelector('.section.active');
+  if(!cur)return;
+  var idx=sectionOrder.indexOf(cur.id);
+  var next=-1;
+  if(e.key==='ArrowRight')next=(idx+1)%sectionOrder.length;
+  else if(e.key==='ArrowLeft')next=(idx-1+sectionOrder.length)%sectionOrder.length;
+  else if(e.key>='1'&&e.key<='6')next=parseInt(e.key,10)-1;
+  if(next>=0&&next!==idx){e.preventDefault();goTo(sectionOrder[next]);}
+});
+window.addEventListener('scroll',function(){
+  var h=document.documentElement;
+  var s=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;
+  document.getElementById('scrollProgress').style.width=Math.min(100,s)+'%';
+});
+
+// COUNT-UP ON HERO
+(function(){
+  var el=document.getElementById('megaNum');
+  if(!el)return;
+  var target=25000;var start=0;var dur=1200;var t0=performance.now();
+  function tick(t){
+    var p=Math.min((t-t0)/dur,1);
+    var e=1-Math.pow(1-p,3);
+    var v=Math.round(start+(target-start)*e);
+    el.textContent=v.toLocaleString('en-US');
+    if(p<1)requestAnimationFrame(tick);
+    else el.textContent='25,000';
+  }
+  setTimeout(function(){requestAnimationFrame(tick);},300);
+})();
+
+// ELIGIBILITY CHECKER
+var ELIG_KEY='nowfoods_elig_v2';
+function loadElig(){
+  try{
+    var s=JSON.parse(localStorage.getItem(ELIG_KEY)||'{}');
+    document.querySelectorAll('.elig-check').forEach(function(i){
+      if(s[i.dataset.id]){i.classList.add('checked');i.setAttribute('aria-checked','true');}
+    });
+  }catch(e){}
+  updateElig();
+}
+function saveElig(){
+  var st={};
+  document.querySelectorAll('.elig-check').forEach(function(i){if(i.classList.contains('checked'))st[i.dataset.id]=1;});
+  try{localStorage.setItem(ELIG_KEY,JSON.stringify(st));}catch(e){}
+}
+function updateElig(){
+  var items=document.querySelectorAll('.elig-check');
+  var checked=document.querySelectorAll('.elig-check.checked').length;
+  var total=items.length;
+  var pct=total?Math.round((checked/total)*100):0;
+  var ring=document.getElementById('eligRing');
+  var score=document.getElementById('eligScore');
+  var msg=document.getElementById('eligMsg');
+  if(checked===total){
+    ring.classList.add('complete');
+    msg.classList.add('ready');
+    msg.textContent='You\'re eligible!';
+    if(!ring.dataset.celebrated){ring.dataset.celebrated='1';showToast('You\'re eligible — go compete! 🏆');}
+  }else{
+    ring.classList.remove('complete');
+    ring.style.background='conic-gradient(var(--now-red) '+pct+'%,var(--paper-line) 0)';
+    msg.classList.remove('ready');
+    msg.textContent=checked===0?'Tap to begin':'Almost there';
+    ring.dataset.celebrated='';
+  }
+  score.textContent=checked+'/'+total;
+}
+document.querySelectorAll('.elig-check').forEach(function(i){
+  i.addEventListener('click',function(){
+    this.classList.toggle('checked');
+    this.setAttribute('aria-checked',this.classList.contains('checked')?'true':'false');
+    saveElig();updateElig();
+  });
+  i.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();this.click();}});
+});
+
+// CALCULATOR
+var calcState={vol:null,gmv:null,dual:null};
+var MAX_PAYOUT=14000;
+function updateCalc(){
+  var vol=calcState.vol?calcState.vol.amt:0;
+  var gmv=calcState.gmv?calcState.gmv.amt:0;
+  var dualEligible=calcState.vol&&calcState.gmv&&calcState.vol.rank>0&&calcState.gmv.rank>0;
+  var dualPanel=document.getElementById('calcDual');
+  if(dualEligible){dualPanel.classList.add('show');}
+  else{
+    dualPanel.classList.remove('show');
+    calcState.dual=null;
+    document.querySelectorAll('.calc-dual-opt').forEach(function(o){o.classList.remove('selected');});
+  }
+  var dualAmt=(dualEligible&&calcState.dual)?calcState.dual.amt:0;
+  var total=vol+gmv+dualAmt;
+  var volEl=document.getElementById('calcVol');
+  var gmvEl=document.getElementById('calcGmv');
+  var dEl=document.getElementById('calcDualVal');
+  volEl.textContent='$'+vol.toLocaleString('en-US');volEl.classList.toggle('none',vol===0);
+  gmvEl.textContent='$'+gmv.toLocaleString('en-US');gmvEl.classList.toggle('none',gmv===0);
+  dEl.textContent='$'+dualAmt.toLocaleString('en-US');dEl.classList.toggle('none',dualAmt===0);
+  animateTo(document.getElementById('calcTotal'),total);
+  // Update gauge
+  var pct=Math.min(100,(total/MAX_PAYOUT)*100);
+  var r=84;var c=2*Math.PI*r;var fill=c*0.75*(pct/100);
+  document.getElementById('gaugeFill').style.strokeDasharray=fill+' '+c;
+  document.getElementById('gaugePct').textContent=Math.round(pct)+'%';
+}
+function animateTo(el,target){
+  var start=parseInt((el.textContent||'0').replace(/,/g,'').replace('$',''),10)||0;
+  var dur=550;var t0=performance.now();
+  function tick(t){
+    var p=Math.min((t-t0)/dur,1);
+    var e=1-Math.pow(1-p,3);
+    var v=Math.round(start+(target-start)*e);
+    el.textContent=v.toLocaleString('en-US');
+    if(p<1)requestAnimationFrame(tick);
+    else el.textContent=target.toLocaleString('en-US');
+  }
+  requestAnimationFrame(tick);
+}
+document.querySelectorAll('.calc-opt').forEach(function(o){
+  o.addEventListener('click',function(){
+    var path=this.dataset.path;
+    var rank=parseInt(this.dataset.rank,10);
+    var amt=parseInt(this.dataset.amt,10);
+    document.querySelectorAll('.calc-opt[data-path="'+path+'"]').forEach(function(x){x.classList.remove('selected');});
+    this.classList.add('selected');
+    calcState[path]={rank:rank,amt:amt};
+    updateCalc();
+  });
+});
+document.querySelectorAll('.calc-dual-opt').forEach(function(o){
+  o.addEventListener('click',function(){
+    var amt=parseInt(this.dataset.amt,10);
+    var dual=parseInt(this.dataset.dual,10);
+    document.querySelectorAll('.calc-dual-opt').forEach(function(x){x.classList.remove('selected');});
+    this.classList.add('selected');
+    calcState.dual={dual:dual,amt:amt};
+    updateCalc();
+  });
+});
+function resetCalc(){
+  calcState={vol:null,gmv:null,dual:null};
+  document.querySelectorAll('.calc-opt,.calc-dual-opt').forEach(function(o){o.classList.remove('selected');});
+  updateCalc();
+  showToast('Calculator reset');
+}
+
+// WELCOME MODAL
+var WELCOME_KEY='nowfoods_welcome_seen_v2';
+function showWelcome(){document.getElementById('welcomeOverlay').classList.add('active');document.body.style.overflow='hidden';}
+function closeWelcome(){
+  document.getElementById('welcomeOverlay').classList.remove('active');
+  document.body.style.overflow='';
+  var trig=document.getElementById('tourTrigger');
+  if(trig)trig.classList.remove('first-time');
+  try{localStorage.setItem(WELCOME_KEY,'1');}catch(e){}
+}
+function closeWelcomeAndStartTour(){closeWelcome();setTimeout(function(){startTour();},300);}
+(function(){var w=document.getElementById('welcomeOverlay');if(w)w.addEventListener('click',function(e){if(e.target===w)closeWelcome();});})();
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    var w=document.getElementById('welcomeOverlay');
+    if(w&&w.classList.contains('active')){closeWelcome();e.stopImmediatePropagation();}
+  }
+});
+(function(){
+  try{
+    var seen=localStorage.getItem(WELCOME_KEY);
+    var tourSeen=localStorage.getItem('nowfoods_tour_seen_v2');
+    if(!seen&&!tourSeen){setTimeout(showWelcome,800);}
+  }catch(e){}
+})();
+
+// TOUR
+var TOUR_KEY='nowfoods_tour_seen_v2';
+var tourSteps=[
+  {type:'welcome',title:'Welcome to your <em>NOW Foods</em> challenge brief',body:'A quick 90-second tour to show you everything — the $25K budget visualization, both pathways, dual bonus, scenarios, eligibility checker, and the live prize calculator with gauge. <b>Press Esc anytime to skip.</b>',section:'overview',deco:'🏆'},
+  {type:'spotlight',target:'#prizeMega',section:'overview',title:'The <em>$25,000</em> prize pool',body:'The total prize pool is split across two pathways ($9K each) plus a dedicated dual-winner bonus pool ($7K). Three winners per pathway, plus three dual bonuses on top.'},
+  {type:'spotlight',target:'#donutCard',section:'overview',title:'Budget at a <em>glance</em>',body:'The donut shows exactly where every dollar of the $25K goes — <b>36% to Video Volume</b>, <b>36% to Highest GMV</b>, and <b>28% to the dual-winner bonus pool</b>.'},
+  {type:'spotlight',target:'#pathwaysPreview',section:'overview',title:'Two ways to <em>win</em>',body:'<b>Video Volume</b> rewards consistency (most qualifying videos). <b>Highest GMV</b> rewards conversion (most sales driven). Each card opens its full breakdown.'},
+  {type:'spotlight',target:'#dualStrip',section:'overview',title:'The <em>dual-winner</em> bonus',body:'Top 3 in BOTH pathways? You unlock a dual-winner bonus of <b>$4K, $2K, or $1K</b> stacked on top of your pathway prizes. Max possible: $14K for one creator.'},
+  {type:'spotlight',target:'#pathVolume',section:'pathways',title:'Video Volume <em>deep dive</em>',body:'Ranked by number of qualifying videos. Full podium, ranking criteria, and tiebreaker (highest views on most recent video wins).'},
+  {type:'spotlight',target:'#pathGMV',section:'pathways',title:'Highest GMV <em>deep dive</em>',body:'Ranked by attributed GMV driven during the challenge window. Tiebreaker: earliest video posted date wins.'},
+  {type:'spotlight',target:'#dualGrid',section:'dual',title:'Three dual <em>bonuses</em>',body:'$4,000 / $2,000 / $1,000 — awarded to the top three dual-pathway performers (creators who placed top 3 in BOTH the Video Volume and Highest GMV pathways).'},
+  {type:'spotlight',target:'.scenarios',section:'scenarios',title:'Pre-built <em>scenarios</em>',body:'Six concrete examples showing exactly how prizes stack across different placement combinations — from "Volume Specialist" ($5K) to "Dual Champion" ($14K max).'},
+  {type:'spotlight',target:'#eligBlock',section:'rules',title:'Eligibility <em>checker</em>',body:'Tap each item to confirm you qualify. Progress saves in your browser, and the ring turns green when you\'re fully eligible.'},
+  {type:'spotlight',target:'.calc-block',section:'calc',title:'Live prize <em>calculator</em>',body:'Pick a placement in each pathway. If you qualify for a dual bonus, choose one. The total animates live and the gauge fills as a percentage of the max possible payout.'},
+  {type:'welcome',title:'You\'re <em>set</em>',body:'Browse the sections, check your eligibility, run scenarios in the calculator. The tour is always one click away — tap <b>"New here?"</b> in the top bar or the <b>?</b> button in the corner anytime.',section:'overview',deco:'✨'}
+];
+var tourState={idx:0,active:false};
+function startTour(){
+  tourState.idx=0;tourState.active=true;
+  document.body.classList.add('tour-active');
+  document.getElementById('tourOverlay').classList.add('active');
+  var trig=document.getElementById('tourTrigger');
+  if(trig)trig.classList.remove('first-time');
+  renderTourStep();
+  try{localStorage.setItem(TOUR_KEY,'1');}catch(e){}
+}
+function endTour(){
+  tourState.active=false;
+  document.body.classList.remove('tour-active');
+  document.getElementById('tourOverlay').classList.remove('active');
+  document.getElementById('tourSpotlight').classList.remove('active');
+  document.getElementById('tourTooltip').classList.remove('active');
+  try{localStorage.setItem(TOUR_KEY,'1');}catch(e){}
+}
+function closeTourBackdrop(e){if(e.target.id==='tourOverlay')endTour();}
+function tourNext(){
+  if(tourState.idx<tourSteps.length-1){tourState.idx++;renderTourStep();}
+  else{endTour();}
+}
+function tourPrev(){if(tourState.idx>0){tourState.idx--;renderTourStep();}}
+function renderTourStep(){
+  var s=tourSteps[tourState.idx];
+  var total=tourSteps.length;
+  var idx=tourState.idx;
+  document.getElementById('tourStep').innerHTML='Step <b>'+(idx+1)+'</b> of '+total;
+  var p=document.getElementById('tourProgress');
+  p.innerHTML='';
+  for(var i=0;i<total;i++){
+    var d=document.createElement('span');
+    d.className='tour-tt-dot'+(i<idx?' done':i===idx?' current':'');
+    p.appendChild(d);
+  }
+  var title=s.title;
+  if(s.deco)title='<span class="tour-bloom">'+s.deco+'</span>'+title;
+  document.getElementById('tourTitle').innerHTML=title;
+  document.getElementById('tourBody').innerHTML=s.body;
+  document.getElementById('tourPrev').disabled=idx===0;
+  document.getElementById('tourNext').innerHTML=idx===total-1?'Done ✓':'Next →';
+  var tt=document.getElementById('tourTooltip');
+  tt.classList.toggle('welcome',s.type==='welcome');
+  tt.classList.toggle('centered',s.type==='welcome');
+  var cur=document.querySelector('.section.active');
+  if(s.section&&cur&&cur.id!==s.section){
+    goTo(s.section);
+    setTimeout(function(){positionTour(s);},320);
+  }else{positionTour(s);}
+}
+function positionTour(s){
+  var spot=document.getElementById('tourSpotlight');
+  var tt=document.getElementById('tourTooltip');
+  if(s.type==='welcome'){
+    spot.classList.remove('active');
+    spot.style.width='0px';spot.style.height='0px';
+    tt.style.top='';tt.style.left='';
+    setTimeout(function(){tt.classList.add('active');},50);
+    return;
+  }
+  var tgt=document.querySelector(s.target);
+  if(!tgt){
+    spot.classList.remove('active');
+    tt.classList.add('centered');
+    setTimeout(function(){tt.classList.add('active');},50);
+    return;
+  }
+  tgt.scrollIntoView({behavior:'smooth',block:'center'});
+  setTimeout(function(){
+    var r=tgt.getBoundingClientRect();
+    if(r.height>window.innerHeight*0.65){
+      spot.classList.remove('active');
+      tt.classList.add('centered');
+      setTimeout(function(){tt.classList.add('active');},60);
+      return;
+    }
+    var pad=8;
+    spot.style.top=Math.max(8,r.top-pad)+'px';
+    spot.style.left=Math.max(8,r.left-pad)+'px';
+    spot.style.width=Math.min(window.innerWidth-16,r.width+pad*2)+'px';
+    spot.style.height=(r.height+pad*2)+'px';
+    spot.classList.add('active');
+    positionTooltipNear(tgt,tt);
+    setTimeout(function(){tt.classList.add('active');},80);
+  },550);
+}
+function positionTooltipNear(tgt,tt){
+  tt.classList.remove('centered');
+  var r=tgt.getBoundingClientRect();
+  var vw=window.innerWidth,vh=window.innerHeight;
+  tt.style.transform='';tt.style.top='-9999px';tt.style.left='-9999px';
+  var ttW=tt.offsetWidth,ttH=tt.offsetHeight;
+  if(vw<760){tt.classList.add('centered');return;}
+  var gap=18,pt,pl;
+  if(r.right+gap+ttW<vw-16){pl=r.right+gap;pt=Math.max(16,Math.min(vh-ttH-16,r.top+r.height/2-ttH/2));}
+  else if(r.left-gap-ttW>16){pl=r.left-gap-ttW;pt=Math.max(16,Math.min(vh-ttH-16,r.top+r.height/2-ttH/2));}
+  else if(r.bottom+gap+ttH<vh-16){pt=r.bottom+gap;pl=Math.max(16,Math.min(vw-ttW-16,r.left+r.width/2-ttW/2));}
+  else if(r.top-gap-ttH>16){pt=r.top-gap-ttH;pl=Math.max(16,Math.min(vw-ttW-16,r.left+r.width/2-ttW/2));}
+  else{tt.classList.add('centered');return;}
+  tt.style.top=pt+'px';tt.style.left=pl+'px';
+}
+window.addEventListener('resize',function(){if(tourState.active){var s=tourSteps[tourState.idx];if(s.type!=='welcome')positionTour(s);}});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'&&tourState.active){endTour();e.stopImmediatePropagation();}
+  else if(tourState.active){
+    if(e.key==='ArrowRight'||e.key==='Enter'){e.preventDefault();e.stopImmediatePropagation();tourNext();}
+    else if(e.key==='ArrowLeft'){e.preventDefault();e.stopImmediatePropagation();tourPrev();}
+  }
+});
+(function(){
+  try{
+    var seen=localStorage.getItem(TOUR_KEY);
+    if(!seen){var trig=document.getElementById('tourTrigger');if(trig)trig.classList.add('first-time');}
+  }catch(e){}
+})();
+
+// TOAST
+var toastTimer;
+function showToast(msg){
+  var t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){t.classList.remove('show');},2500);
+}
+
+// REVEAL ON SCROLL
+var revealEls=document.querySelectorAll('#prizeMega,#donutCard,#metaStrip,#pathwaysPreview,#dualStrip');
+revealEls.forEach(function(el){if(el)el.classList.add('reveal');});
+var ro=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+revealEls.forEach(function(el){if(el)ro.observe(el);});
+
+// INIT
+loadElig();
+updateCalc();
+</script>
+</body>
+</html>
